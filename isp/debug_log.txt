@@ -1,0 +1,321 @@
+[2025-05-05 17:43:08] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:43:08] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:43:09] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:43:09] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:43:09] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:43:10] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:43:10] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:43:10] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:43:13] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:43:13] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:43:14] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:43:14] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:43:14] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:43:14] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:43:14] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:43:14] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:45:16] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:45:16] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:45:17] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:17] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:45:17] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:45:18] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:18] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:45:18] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:45:32] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:45:32] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:45:33] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:33] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:45:33] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:45:33] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:33] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:45:33] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:45:36] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:45:36] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:45:36] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:36] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:45:36] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:45:37] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:37] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:45:37] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:45:41] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:45:41] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:45:41] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:41] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:45:41] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:45:42] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:42] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:45:42] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:45:46] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:45:46] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:45:47] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:47] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:45:47] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:45:47] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:47] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:45:47] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:45:57] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:45:57] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:45:57] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:57] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:45:57] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:45:58] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:45:58] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:45:58] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:46:09] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:46:09] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:46:10] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:46:10] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:46:10] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:46:10] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:46:10] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:46:10] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:47:04] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:47:04] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:47:05] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:47:05] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:47:05] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:47:06] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:47:06] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:47:06] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:47:12] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:47:12] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:47:13] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:47:13] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:47:13] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:47:13] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:47:13] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:47:13] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:47:37] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:47:37] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:47:38] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:47:38] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:47:38] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:47:39] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:47:39] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:47:39] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 17:47:49] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 17:47:49] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 17:47:50] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:47:50] Format de réponse invalide depuis ip-api.com
+[2025-05-05 17:47:50] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 17:47:51] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 17:47:51] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 17:47:51] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:09:31] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:09:31] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:09:32] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:32] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:09:32] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:09:33] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:33] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:09:33] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:09:35] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:09:35] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:09:35] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:35] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:09:35] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:09:36] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:36] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:09:36] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:09:40] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:09:40] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:09:41] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:41] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:09:41] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:09:41] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:41] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:09:41] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:09:44] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:09:44] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:09:54] Échec de la récupération avec cURL. Erreur: Connection timed out after 10005 milliseconds
+[2025-05-05 18:09:54] Récupération réussie avec file_get_contents
+[2025-05-05 18:09:54] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:09:54] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:09:55] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:55] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:09:55] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:09:55] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:09:55] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:09:55] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:55] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:09:55] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:09:56] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:09:56] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:09:56] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:10:00] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:10:00] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:10:01] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:10:01] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:10:01] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:10:01] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:10:01] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:10:01] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:12:07] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:12:07] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:12:08] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:12:08] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:12:08] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:12:09] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:12:09] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:12:09] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:12:16] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:12:16] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:12:17] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:12:17] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:12:17] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:12:17] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:12:17] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:12:17] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:12:33] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:12:33] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:12:34] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:12:34] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:12:34] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:12:34] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:12:34] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:12:34] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:17:41] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:17:41] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:17:42] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:17:42] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:17:42] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:17:43] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:17:43] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:17:43] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:17:45] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:17:45] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:17:45] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:17:45] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:17:45] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:17:46] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:17:46] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:17:46] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:18:15] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:18:15] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:18:15] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:15] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:18:15] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:18:16] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:16] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:18:16] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:18:16] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:18:16] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:18:17] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:17] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:18:17] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:18:17] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:17] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:18:17] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:18:29] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:18:29] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:18:30] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:30] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:18:30] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:18:30] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:30] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:18:30] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:18:33] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:18:33] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:18:34] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:34] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:18:34] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:18:34] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:34] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:18:34] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:18:38] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:18:38] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:18:39] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:39] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:18:39] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:18:40] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:40] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:18:40] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:18:42] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:18:42] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:18:43] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:43] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:18:43] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:18:44] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:18:44] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:18:44] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:22:26] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:22:26] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:22:27] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:22:27] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:22:27] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:22:28] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:22:28] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:22:28] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:25:57] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:25:57] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:25:58] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:25:58] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:25:58] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:25:59] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:25:59] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:25:59] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:26:13] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:26:13] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:26:14] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:26:14] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:26:14] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:26:15] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:26:15] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:26:15] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:26:46] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:26:46] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:26:47] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:26:47] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:26:47] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:26:49] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:26:49] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:26:49] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-05 18:29:49] Tentative de récupération des informations pour IP: ::1
+[2025-05-05 18:29:49] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-05 18:29:50] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:29:50] Format de réponse invalide depuis ip-api.com
+[2025-05-05 18:29:50] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-05 18:29:51] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-05 18:29:51] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-05 18:29:51] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-06 01:37:14] Tentative de récupération des informations pour IP: ::1
+[2025-05-06 01:37:14] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-06 01:37:17] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 01:37:17] Format de réponse invalide depuis ip-api.com
+[2025-05-06 01:37:17] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-06 01:37:20] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 01:37:20] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-06 01:37:20] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-06 01:37:24] Tentative de récupération des informations pour IP: ::1
+[2025-05-06 01:37:24] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-06 01:37:26] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 01:37:26] Format de réponse invalide depuis ip-api.com
+[2025-05-06 01:37:26] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-06 01:37:27] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 01:37:27] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-06 01:37:27] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-06 01:37:48] Tentative de récupération des informations pour IP: ::1
+[2025-05-06 01:37:48] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-06 01:37:50] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 01:37:50] Format de réponse invalide depuis ip-api.com
+[2025-05-06 01:37:50] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-06 01:37:54] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 01:37:54] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-06 01:37:54] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-06 03:35:33] Tentative de récupération des informations pour IP: ::1
+[2025-05-06 03:35:33] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-06 03:35:36] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 03:35:36] Format de réponse invalide depuis ip-api.com
+[2025-05-06 03:35:36] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-06 03:35:38] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 03:35:38] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-06 03:35:38] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini
+[2025-05-06 03:35:41] Tentative de récupération des informations pour IP: ::1
+[2025-05-06 03:35:41] Tentative de récupération depuis URL: http://pro.ip-api.com/json/::1?key=5Vd0oItzYt1zsQV
+[2025-05-06 03:35:43] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 03:35:43] Format de réponse invalide depuis ip-api.com
+[2025-05-06 03:35:43] Tentative de récupération depuis URL: http://ipinfo.io/::1/json
+[2025-05-06 03:35:44] Récupération réussie avec cURL. HTTP code: 200
+[2025-05-06 03:35:44] Informations récupérées avec succès depuis ipinfo.io
+[2025-05-06 03:35:44] Informations IP trouvées via ipinfo.io: ISP=non défini, Pays=non défini, Code pays=non défini

@@ -1,0 +1,690 @@
+{
+  "politic": {
+    "IT": {
+      "page_title": "Politiche e Informazioni Legali",
+      "page_subtitle": "Informazioni complete sulle nostre politiche di privacy, termini di servizio, cookie e note legali.",
+      "nav_privacy": "Privacy",
+      "nav_terms": "Termini e Condizioni",
+      "nav_cookies": "Cookie",
+      "nav_legal": "Note Legali",
+      
+      "privacy_title": "Politica sulla Privacy",
+      "privacy_intro": "La presente Politica sulla Privacy descrive come Mondial Relay raccoglie, utilizza e protegge i dati personali che ci fornisci. Ci impegniamo a proteggere la tua privacy e a rispettare le leggi applicabili sulla protezione dei dati.",
+      "privacy_collect_title": "Informazioni che raccogliamo",
+      "privacy_collect_text": "Raccogliamo diversi tipi di informazioni per fornire e migliorare i nostri servizi. Queste informazioni possono includere dati personali che ci fornisci direttamente o che raccogliamo automaticamente attraverso l'uso dei nostri servizi.",
+      
+      "table_data_type": "Tipo di dati",
+      "table_purpose": "Finalità",
+      "table_retention": "Periodo di conservazione",
+      
+      "data_type_contact": "Informazioni di contatto",
+      "data_purpose_contact": "Per comunicare con te riguardo ai nostri servizi",
+      "data_retention_contact": "3 anni dall'ultimo contatto",
+      
+      "data_type_account": "Dati dell'account",
+      "data_purpose_account": "Per gestire il tuo account e fornirti i servizi richiesti",
+      "data_retention_account": "Per tutta la durata dell'account, più 3 anni dopo la chiusura",
+      
+      "data_type_transaction": "Dettagli delle transazioni",
+      "data_purpose_transaction": "Per elaborare i pagamenti e consegnare i pacchi",
+      "data_retention_transaction": "10 anni per fini contabili e fiscali",
+      
+      "data_type_technical": "Dati tecnici",
+      "data_purpose_technical": "Per migliorare i nostri servizi e garantirne la sicurezza",
+      "data_retention_technical": "13 mesi",
+      
+      "privacy_sharing_title": "Condivisione delle informazioni",
+      "privacy_sharing_text": "Condividiamo le tue informazioni solo quando è necessario per fornirti i servizi richiesti o quando siamo legalmente obbligati a farlo. I nostri partner hanno accesso solo alle informazioni necessarie per svolgere le loro funzioni.",
+      
+      "privacy_partners_title": "I nostri partner di fiducia",
+      "privacy_partners_text": "Collaboriamo con partner selezionati per offrire servizi completi di spedizione e consegna. Tutti i nostri partner sono soggetti a rigorosi obblighi contrattuali per proteggere i tuoi dati personali.",
+      
+      "privacy_legal_title": "Base giuridica per il trattamento",
+      "privacy_legal_text": "Trattiamo i tuoi dati personali in conformità con le normative sulla protezione dei dati e sulla base di uno o più dei seguenti motivi: consenso, adempimento contrattuale, obblighi legali o interessi legittimi.",
+      
+      "privacy_consent_title": "Il tuo consenso",
+      "privacy_consent_text": "In alcuni casi, ti chiederemo esplicitamente il consenso prima di raccogliere o utilizzare i tuoi dati personali, ad esempio per l'invio di comunicazioni di marketing. Puoi ritirare il tuo consenso in qualsiasi momento.",
+      
+      "privacy_rights_title": "I tuoi diritti",
+      "privacy_rights_text": "Hai diversi diritti in relazione ai tuoi dati personali. Di seguito sono elencati i diritti fondamentali che puoi esercitare:",
+      
+      "right_access": "Diritto di accesso",
+      "right_access_desc": "Puoi richiedere di accedere ai dati personali che abbiamo su di te.",
+      
+      "right_rectification": "Diritto di rettifica",
+      "right_rectification_desc": "Puoi richiedere la correzione di dati personali inesatti o incompleti.",
+      
+      "right_erasure": "Diritto alla cancellazione",
+      "right_erasure_desc": "In determinate circostanze, puoi richiedere la cancellazione dei tuoi dati personali.",
+      
+      "right_restriction": "Diritto alla limitazione del trattamento",
+      "right_restriction_desc": "Puoi richiedere di limitare il trattamento dei tuoi dati personali in determinate circostanze.",
+      
+      "right_portability": "Diritto alla portabilità dei dati",
+      "right_portability_desc": "Puoi richiedere di ricevere i tuoi dati in un formato strutturato e trasferirli a un altro titolare.",
+      
+      "right_object": "Diritto di opposizione",
+      "right_object_desc": "Puoi opporti al trattamento dei tuoi dati personali in determinate circostanze.",
+      
+      "contact_dpo_title": "Come contattare il nostro Responsabile della Protezione dei Dati",
+      "contact_dpo_text": "Se hai domande o preoccupazioni riguardo alla protezione dei tuoi dati personali, puoi contattare il nostro Responsabile della Protezione dei Dati utilizzando i seguenti dettagli:",
+      "postal_address": "Indirizzo postale",
+      "dpo_department": "Dipartimento per la Protezione dei Dati",
+      
+      "terms_title": "Termini e Condizioni",
+      "terms_intro": "I presenti Termini e Condizioni regolano l'utilizzo dei servizi offerti da Mondial Relay. Utilizzando i nostri servizi, accetti di essere vincolato da questi termini.",
+      
+      "terms_definitions_title": "Definizioni",
+      "terms_definitions_text": "In questi Termini e Condizioni, 'noi', 'nostro' e 'Mondial Relay' si riferiscono a Mondial Relay SAS. 'Tu', 'tuo' si riferisce all'utente o al cliente dei servizi. 'Servizi' si riferisce a tutti i servizi offerti da Mondial Relay.",
+      
+      "terms_application_title": "Ambito di applicazione",
+      "terms_application_text": "Questi Termini e Condizioni si applicano a tutti i servizi offerti da Mondial Relay, inclusi i servizi di spedizione, di consegna e i servizi online tramite il nostro sito web o le nostre applicazioni mobili.",
+      
+      "terms_services_title": "Descrizione dei servizi",
+      "terms_services_text": "Mondial Relay offre servizi di consegna di pacchi e documenti attraverso una rete di punti di ritiro e consegna. I dettagli specifici dei servizi sono descritti nelle nostre offerte commerciali e nel nostro sito web.",
+      
+      "terms_important_note": "Nota importante",
+      "terms_important_text": "Non tutti i servizi sono disponibili in tutte le località. I tempi di consegna indicati sono stime e non sono garantiti. Alcuni articoli possono essere soggetti a restrizioni specifiche.",
+      
+      "terms_price_title": "Prezzi e tariffe",
+      "terms_price_text": "I prezzi dei nostri servizi sono indicati nelle nostre tariffe correnti, disponibili sul nostro sito web o presso i punti di servizio. Ci riserviamo il diritto di modificare i prezzi in qualsiasi momento, previa comunicazione adeguata.",
+      
+      "terms_payment_title": "Pagamento",
+      "terms_payment_text": "Accettiamo vari metodi di pagamento come specificato sul nostro sito web. Il pagamento deve essere effettuato prima della fornitura del servizio, salvo accordo contrario. Possiamo applicare sovrapprezzi per determinate modalità di pagamento.",
+      
+      "terms_delivery_title": "Consegna presso un punto di ritiro",
+      "terms_delivery_text": "I pacchi consegnati presso un punto di ritiro Mondial Relay rimangono disponibili per il ritiro per un periodo limitato (generalmente 14 giorni). Dopo questo periodo, i pacchi non ritirati vengono restituiti al mittente.",
+      
+      "terms_pickup_title": "Ritiro dei pacchi",
+      "terms_pickup_text": "Per ritirare un pacco, è necessario presentare un documento d'identità valido e il codice di ritiro. Se qualcun altro ritira il pacco per tuo conto, deve presentare una delega scritta e un documento d'identità.",
+      
+      "terms_home_title": "Consegna a domicilio",
+      "terms_home_text": "Per le consegne a domicilio, faremo il possibile per consegnare all'indirizzo indicato. In caso di assenza, il pacco potrebbe essere consegnato a un vicino o lasciato in un luogo sicuro, se autorizzato, o portato al punto di ritiro più vicino.",
+      
+      "terms_liability_title": "Limitazione di responsabilità",
+      "terms_liability_text": "La nostra responsabilità è limitata secondo le disposizioni delle convenzioni internazionali applicabili e delle leggi nazionali. La compensazione massima per perdita o danno è limitata come specificato nelle nostre condizioni di trasporto.",
+      
+      "terms_right_withdrawal_title": "Diritto di recesso",
+      "terms_right_withdrawal_text": "Secondo le leggi sulla protezione dei consumatori, potresti avere il diritto di recedere dal contratto entro 14 giorni dalla conclusione, salvo che il servizio sia già stato completamente eseguito con il tuo consenso esplicito.",
+      
+      "terms_complaints_title": "Reclami e risoluzione delle controversie",
+      "terms_complaints_text": "Tutti i reclami devono essere presentati entro i termini specificati nelle nostre condizioni di trasporto. Ci impegniamo a risolvere le controversie in modo amichevole. Se non è possibile raggiungere un accordo, la controversia può essere sottoposta alle autorità competenti.",
+      
+      "terms_applicable_law_title": "Legge applicabile",
+      "terms_applicable_law_text": "Questi Termini e Condizioni sono regolati e interpretati in conformità con le leggi del paese in cui Mondial Relay opera. Le controversie che non possono essere risolte amichevolmente saranno sottoposte alla giurisdizione esclusiva dei tribunali competenti.",
+      
+      "cookies_title": "Politica sui Cookie",
+      "cookies_intro": "La presente Politica sui Cookie spiega come Mondial Relay utilizza i cookie e tecnologie simili sul proprio sito web e nelle proprie applicazioni mobili.",
+      
+      "cookies_what_title": "Cosa sono i cookie?",
+      "cookies_what_text": "I cookie sono piccoli file di testo che vengono memorizzati sul tuo dispositivo quando visiti un sito web. Sono ampiamente utilizzati per far funzionare i siti web o per farli funzionare in modo più efficiente, oltre a fornire informazioni ai proprietari del sito.",
+      
+      "cookies_types_title": "Tipi di cookie che utilizziamo",
+      "cookies_types_text": "Utilizziamo diversi tipi di cookie per varie finalità. Alcuni sono essenziali per il funzionamento del nostro sito, mentre altri ci aiutano a migliorare l'esperienza dell'utente o a raccogliere statistiche anonime.",
+      
+      "cookies_necessary_title": "Cookie necessari",
+      "cookies_necessary_text": "Questi cookie sono essenziali per consentirti di navigare nel sito e utilizzarne le funzionalità. Senza questi cookie, non saremmo in grado di fornire alcuni servizi che hai richiesto.",
+      
+      "cookies_preferences_title": "Cookie di preferenza",
+      "cookies_preferences_text": "Questi cookie ci permettono di ricordare le tue preferenze e personalizzare il nostro sito di conseguenza. Ad esempio, possiamo memorizzare la tua posizione per mostrarti i punti di ritiro più vicini.",
+      
+      "cookies_statistics_title": "Cookie statistici",
+      "cookies_statistics_text": "Questi cookie ci aiutano a capire come i visitatori interagiscono con il nostro sito raccogliendo e riportando informazioni in forma anonima. Ci aiutano a migliorare il funzionamento del nostro sito.",
+      
+      "cookies_marketing_title": "Cookie di marketing",
+      "cookies_marketing_text": "Questi cookie vengono utilizzati per tracciare i visitatori attraverso i siti web. L'intenzione è quella di visualizzare annunci che siano rilevanti e interessanti per il singolo utente.",
+      
+      "cookies_control_title": "Come controllare i cookie",
+      "cookies_control_text": "Puoi controllare e gestire i cookie in diversi modi. Tieni presente che la rimozione o il blocco dei cookie potrebbe influire sulla tua esperienza utente e parti del nostro sito potrebbero non essere più completamente accessibili.",
+      
+      "cookies_browser_title": "Impostazioni del browser",
+      "cookies_browser_text": "La maggior parte dei browser ti consente di visualizzare, gestire, eliminare e bloccare i cookie per un sito web. Tieni presente che se elimini tutti i cookie, le tue preferenze verranno resettate, inclusa la preferenza di non utilizzare i cookie.",
+      
+      "cookies_third_party_title": "Cookie di terze parti",
+      "cookies_third_party_text": "Alcune pagine del nostro sito web potrebbero includere contenuti di terze parti come YouTube, Google Maps o social network. Questi fornitori di terze parti potrebbero impostare i propri cookie o cookie di tracciamento quando visiti tali pagine.",
+      
+      "cookies_provider": "Fornitore",
+      "cookies_purpose": "Scopo",
+      "cookies_policy_link": "Link alla politica",
+      
+      "cookies_analytics_purpose": "Analizza l'utilizzo del sito web per migliorare l'esperienza utente",
+      "cookies_facebook_purpose": "Permette l'integrazione con i social media e funzionalità di tracciamento pubblicitario",
+      "cookies_hotjar_purpose": "Analizza il comportamento degli utenti per migliorare il sito web",
+      
+      "view_policy": "Visualizza politica",
+      
+      "legal_title": "Note Legali",
+      "legal_intro": "Questo documento contiene le informazioni legali obbligatorie relative a Mondial Relay, al sito web e ai servizi offerti.",
+      
+      "legal_company_title": "Informazioni sull'azienda",
+      "legal_form": "Forma giuridica",
+      "legal_capital": "Capitale sociale",
+      "legal_registration": "Numero di registrazione",
+      "legal_vat": "Partita IVA",
+      "legal_address": "Indirizzo",
+      "legal_phone": "Telefono",
+      "legal_email": "Email",
+      
+      "legal_director_title": "Direzione della pubblicazione",
+      "legal_director_text": "Il Direttore della pubblicazione del sito web è il Presidente di Mondial Relay SAS.",
+      
+      "legal_hosting_title": "Informazioni sull'hosting",
+      
+      "legal_ip_title": "Proprietà intellettuale",
+      "legal_ip_text": "Tutti gli elementi del sito web di Mondial Relay (inclusi ma non limitati a testi, grafici, immagini, logo, icone) sono proprietà esclusiva di Mondial Relay o dei suoi partner. Qualsiasi riproduzione, distribuzione o utilizzo senza autorizzazione esplicita è severamente vietato e può costituire una violazione dei diritti di proprietà intellettuale.",
+      
+      "legal_warning_title": "Avvertenza",
+      "legal_warning_text": "Le informazioni contenute in questo sito web sono fornite solo a scopo informativo. Mondial Relay si impegna a garantire l'accuratezza delle informazioni ma non può garantire che siano sempre complete, precise e aggiornate.",
+      
+      "legal_disputes_title": "Risoluzione delle controversie",
+      "legal_disputes_text": "Qualsiasi controversia relativa all'uso di questo sito web o ai servizi offerti da Mondial Relay sarà soggetta alle leggi applicabili e alla giurisdizione dei tribunali competenti.",
+      
+      "legal_mediation_title": "Mediazione del consumatore",
+      "legal_mediation_text": "In conformità con le normative sulla protezione dei consumatori, offriamo un servizio di mediazione per risolvere le controversie. I dettagli su come accedere a questo servizio possono essere ottenuti contattando il nostro servizio clienti.",
+      
+      "legal_online_dispute_title": "Risoluzione delle controversie online",
+      "legal_online_dispute_text": "La Commissione Europea fornisce una piattaforma per la risoluzione delle controversie online (ODR) che è accessibile al seguente link:",
+      
+      "legal_governing_law_title": "Legge applicabile",
+      "legal_governing_law_text": "Questo sito web e i servizi offerti sono regolati dalle leggi del paese in cui Mondial Relay opera. L'uso di questo sito web implica l'accettazione di questa giurisdizione.",
+      
+      "last_updated": "Ultimo aggiornamento"
+    },
+    "PT": {
+      "page_title": "Políticas e Informações Legais",
+      "page_subtitle": "Informações completas sobre nossas políticas de privacidade, termos de serviço, cookies e notas legais.",
+      "nav_privacy": "Privacidade",
+      "nav_terms": "Termos e Condições",
+      "nav_cookies": "Cookies",
+      "nav_legal": "Notas Legais",
+      
+      "privacy_title": "Política de Privacidade",
+      "privacy_intro": "Esta Política de Privacidade descreve como a Mondial Relay coleta, utiliza e protege os dados pessoais que você nos fornece. Estamos comprometidos em proteger sua privacidade e respeitar as leis aplicáveis de proteção de dados.",
+      "privacy_collect_title": "Informações que coletamos",
+      "privacy_collect_text": "Coletamos vários tipos de informações para fornecer e melhorar nossos serviços. Essas informações podem incluir dados pessoais que você nos fornece diretamente ou que coletamos automaticamente através do uso de nossos serviços.",
+      
+      "table_data_type": "Tipo de dados",
+      "table_purpose": "Finalidade",
+      "table_retention": "Período de retenção",
+      
+      "data_type_contact": "Informações de contato",
+      "data_purpose_contact": "Para comunicar com você sobre nossos serviços",
+      "data_retention_contact": "3 anos após o último contato",
+      
+      "data_type_account": "Dados da conta",
+      "data_purpose_account": "Para gerenciar sua conta e fornecer os serviços solicitados",
+      "data_retention_account": "Durante a vigência da conta, mais 3 anos após o encerramento",
+      
+      "data_type_transaction": "Detalhes de transações",
+      "data_purpose_transaction": "Para processar pagamentos e entregar encomendas",
+      "data_retention_transaction": "10 anos para fins contábeis e fiscais",
+      
+      "data_type_technical": "Dados técnicos",
+      "data_purpose_technical": "Para melhorar nossos serviços e garantir a segurança",
+      "data_retention_technical": "13 meses",
+      
+      "privacy_sharing_title": "Compartilhamento de informações",
+      "privacy_sharing_text": "Compartilhamos suas informações apenas quando necessário para fornecer os serviços solicitados ou quando somos legalmente obrigados a fazê-lo. Nossos parceiros têm acesso apenas às informações necessárias para desempenhar suas funções.",
+      
+      "privacy_partners_title": "Nossos parceiros de confiança",
+      "privacy_partners_text": "Colaboramos com parceiros selecionados para oferecer serviços abrangentes de envio e entrega. Todos os nossos parceiros estão sujeitos a rigorosas obrigações contratuais para proteger seus dados pessoais.",
+      
+      "privacy_legal_title": "Base legal para processamento",
+      "privacy_legal_text": "Processamos seus dados pessoais de acordo com os regulamentos de proteção de dados e com base em um ou mais dos seguintes motivos: consentimento, cumprimento contratual, obrigações legais ou interesses legítimos.",
+      
+      "privacy_consent_title": "Seu consentimento",
+      "privacy_consent_text": "Em alguns casos, solicitaremos explicitamente seu consentimento antes de coletar ou utilizar seus dados pessoais, por exemplo, para enviar comunicações de marketing. Você pode retirar seu consentimento a qualquer momento.",
+      
+      "privacy_rights_title": "Seus direitos",
+      "privacy_rights_text": "Você tem vários direitos em relação aos seus dados pessoais. Abaixo estão listados os direitos fundamentais que você pode exercer:",
+      
+      "right_access": "Direito de acesso",
+      "right_access_desc": "Você pode solicitar acesso aos dados pessoais que temos sobre você.",
+      
+      "right_rectification": "Direito de retificação",
+      "right_rectification_desc": "Você pode solicitar a correção de dados pessoais imprecisos ou incompletos.",
+      
+      "right_erasure": "Direito ao apagamento",
+      "right_erasure_desc": "Em determinadas circunstâncias, você pode solicitar a exclusão de seus dados pessoais.",
+      
+      "right_restriction": "Direito à restrição de processamento",
+      "right_restriction_desc": "Você pode solicitar a restrição do processamento de seus dados pessoais em determinadas circunstâncias.",
+      
+      "right_portability": "Direito à portabilidade de dados",
+      "right_portability_desc": "Você pode solicitar o recebimento de seus dados em formato estruturado e transferi-los para outro controlador.",
+      
+      "right_object": "Direito de oposição",
+      "right_object_desc": "Você pode se opor ao processamento de seus dados pessoais em determinadas circunstâncias.",
+      
+      "contact_dpo_title": "Como contatar nosso Encarregado de Proteção de Dados",
+      "contact_dpo_text": "Se você tiver dúvidas ou preocupações sobre a proteção de seus dados pessoais, pode contatar nosso Encarregado de Proteção de Dados usando os seguintes detalhes:",
+      "postal_address": "Endereço postal",
+      "dpo_department": "Departamento de Proteção de Dados",
+      
+      "terms_title": "Termos e Condições",
+      "terms_intro": "Estes Termos e Condições regem o uso dos serviços oferecidos pela Mondial Relay. Ao utilizar nossos serviços, você concorda em estar vinculado por estes termos.",
+      
+      "terms_definitions_title": "Definições",
+      "terms_definitions_text": "Nestes Termos e Condições, 'nós', 'nosso' e 'Mondial Relay' referem-se à Mondial Relay SAS. 'Você', 'seu' referem-se ao usuário ou cliente dos serviços. 'Serviços' refere-se a todos os serviços oferecidos pela Mondial Relay.",
+      
+      "terms_application_title": "Âmbito de aplicação",
+      "terms_application_text": "Estes Termos e Condições aplicam-se a todos os serviços oferecidos pela Mondial Relay, incluindo serviços de envio, entrega e serviços online através do nosso site ou aplicativos móveis.",
+      
+      "terms_services_title": "Descrição dos serviços",
+      "terms_services_text": "A Mondial Relay oferece serviços de entrega de encomendas e documentos através de uma rede de pontos de coleta e entrega. Os detalhes específicos dos serviços são descritos em nossas ofertas comerciais e em nosso site.",
+      
+      "terms_important_note": "Nota importante",
+      "terms_important_text": "Nem todos os serviços estão disponíveis em todas as localidades. Os prazos de entrega indicados são estimativas e não são garantidos. Alguns itens podem estar sujeitos a restrições específicas.",
+      
+      "terms_price_title": "Preços e tarifas",
+      "terms_price_text": "Os preços de nossos serviços são indicados em nossas tarifas atuais, disponíveis em nosso site ou nos pontos de serviço. Reservamo-nos o direito de alterar os preços a qualquer momento, mediante comunicação adequada.",
+      
+      "terms_payment_title": "Pagamento",
+      "terms_payment_text": "Aceitamos vários métodos de pagamento conforme especificado em nosso site. O pagamento deve ser efetuado antes da prestação do serviço, salvo acordo em contrário. Podemos aplicar sobretaxas para determinados métodos de pagamento.",
+      
+      "terms_delivery_title": "Entrega em ponto de coleta",
+      "terms_delivery_text": "As encomendas entregues em um ponto de coleta da Mondial Relay permanecem disponíveis para retirada por um período limitado (geralmente 14 dias). Após este período, as encomendas não retiradas são devolvidas ao remetente.",
+      
+      "terms_pickup_title": "Retirada de encomendas",
+      "terms_pickup_text": "Para retirar uma encomenda, é necessário apresentar um documento de identidade válido e o código de retirada. Se outra pessoa retirar a encomenda em seu nome, deve apresentar uma autorização por escrito e um documento de identidade.",
+      
+      "terms_home_title": "Entrega domiciliar",
+      "terms_home_text": "Para entregas domiciliares, faremos o possível para entregar no endereço indicado. Em caso de ausência, a encomenda poderá ser entregue a um vizinho ou deixada em local seguro, se autorizado, ou levada ao ponto de coleta mais próximo.",
+      
+      "terms_liability_title": "Limitação de responsabilidade",
+      "terms_liability_text": "Nossa responsabilidade é limitada de acordo com as disposições das convenções internacionais aplicáveis e das leis nacionais. A compensação máxima por perda ou dano é limitada conforme especificado em nossas condições de transporte.",
+      
+      "terms_right_withdrawal_title": "Direito de desistência",
+      "terms_right_withdrawal_text": "De acordo com as leis de proteção ao consumidor, você pode ter o direito de desistir do contrato dentro de 14 dias após a conclusão, a menos que o serviço já tenha sido completamente executado com seu consentimento explícito.",
+      
+      "terms_complaints_title": "Reclamações e resolução de disputas",
+      "terms_complaints_text": "Todas as reclamações devem ser apresentadas dentro dos prazos especificados em nossas condições de transporte. Comprometemo-nos a resolver disputas amigavelmente. Se não for possível chegar a um acordo, a disputa pode ser submetida às autoridades competentes.",
+      
+      "terms_applicable_law_title": "Lei aplicável",
+      "terms_applicable_law_text": "Estes Termos e Condições são regidos e interpretados de acordo com as leis do país onde a Mondial Relay opera. As disputas que não possam ser resolvidas amigavelmente serão submetidas à jurisdição exclusiva dos tribunais competentes.",
+      
+      "cookies_title": "Política de Cookies",
+      "cookies_intro": "Esta Política de Cookies explica como a Mondial Relay usa cookies e tecnologias semelhantes em seu site e aplicativos móveis.",
+      
+      "cookies_what_title": "O que são cookies?",
+      "cookies_what_text": "Cookies são pequenos arquivos de texto que são armazenados em seu dispositivo quando você visita um site. Eles são amplamente utilizados para fazer os sites funcionarem ou funcionarem de forma mais eficiente, além de fornecer informações aos proprietários do site.",
+      
+      "cookies_types_title": "Tipos de cookies que utilizamos",
+      "cookies_types_text": "Utilizamos diferentes tipos de cookies para várias finalidades. Alguns são essenciais para o funcionamento do nosso site, enquanto outros nos ajudam a melhorar a experiência do usuário ou coletar estatísticas anônimas.",
+      
+      "cookies_necessary_title": "Cookies necessários",
+      "cookies_necessary_text": "Estes cookies são essenciais para permitir que você navegue pelo site e utilize suas funcionalidades. Sem estes cookies, não seríamos capazes de fornecer alguns serviços que você solicitou.",
+      
+      "cookies_preferences_title": "Cookies de preferência",
+      "cookies_preferences_text": "Estes cookies nos permitem lembrar suas preferências e personalizar nosso site de acordo. Por exemplo, podemos armazenar sua localização para mostrar os pontos de coleta mais próximos.",
+      
+      "cookies_statistics_title": "Cookies estatísticos",
+      "cookies_statistics_text": "Estes cookies nos ajudam a entender como os visitantes interagem com nosso site, coletando e relatando informações anonimamente. Eles nos ajudam a melhorar o funcionamento do nosso site.",
+      
+      "cookies_marketing_title": "Cookies de marketing",
+      "cookies_marketing_text": "Estes cookies são usados para rastrear visitantes em sites. A intenção é exibir anúncios que sejam relevantes e atraentes para o usuário individual.",
+      
+      "cookies_control_title": "Como controlar cookies",
+      "cookies_control_text": "Você pode controlar e gerenciar cookies de várias maneiras. Observe que a remoção ou o bloqueio de cookies pode afetar sua experiência de usuário e partes do nosso site podem não ser mais totalmente acessíveis.",
+      
+      "cookies_browser_title": "Configurações do navegador",
+      "cookies_browser_text": "A maioria dos navegadores permite que você visualize, gerencie, exclua e bloqueie cookies para um site. Observe que se você excluir todos os cookies, suas preferências serão redefinidas, incluindo a preferência de não usar cookies.",
+      
+      "cookies_third_party_title": "Cookies de terceiros",
+      "cookies_third_party_text": "Algumas páginas do nosso site podem incluir conteúdo de terceiros como YouTube, Google Maps ou redes sociais. Esses fornecedores terceiros podem definir seus próprios cookies ou cookies de rastreamento quando você visita tais páginas.",
+      
+      "cookies_provider": "Fornecedor",
+      "cookies_purpose": "Finalidade",
+      "cookies_policy_link": "Link para política",
+      
+      "cookies_analytics_purpose": "Analisa o uso do site para melhorar a experiência do usuário",
+      "cookies_facebook_purpose": "Permite integração com redes sociais e funcionalidades de rastreamento publicitário",
+      "cookies_hotjar_purpose": "Analisa o comportamento do usuário para melhorar o site",
+      
+      "view_policy": "Ver política",
+      
+      "legal_title": "Notas Legais",
+      "legal_intro": "Este documento contém as informações legais obrigatórias relativas à Mondial Relay, ao site e aos serviços oferecidos.",
+      
+      "legal_company_title": "Informações da empresa",
+      "legal_form": "Forma jurídica",
+      "legal_capital": "Capital social",
+      "legal_registration": "Número de registro",
+      "legal_vat": "Número de IVA",
+      "legal_address": "Endereço",
+      "legal_phone": "Telefone",
+      "legal_email": "Email",
+      
+      "legal_director_title": "Direção de publicação",
+      "legal_director_text": "O Diretor de publicação do site é o Presidente da Mondial Relay SAS.",
+      
+      "legal_hosting_title": "Informações de hospedagem",
+      
+      "legal_ip_title": "Propriedade intelectual",
+      "legal_ip_text": "Todos os elementos do site da Mondial Relay (incluindo, mas não se limitando a textos, gráficos, imagens, logotipos, ícones) são propriedade exclusiva da Mondial Relay ou de seus parceiros. Qualquer reprodução, distribuição ou uso sem autorização expressa é estritamente proibido e pode constituir violação de direitos de propriedade intelectual.",
+      
+      "legal_warning_title": "Advertência",
+      "legal_warning_text": "As informações contidas neste site são fornecidas apenas para fins informativos. A Mondial Relay se esforça para garantir a precisão das informações, mas não pode garantir que sejam sempre completas, precisas e atualizadas.",
+      
+      "legal_disputes_title": "Resolução de disputas",
+      "legal_disputes_text": "Qualquer disputa relacionada ao uso deste site ou aos serviços oferecidos pela Mondial Relay estará sujeita às leis aplicáveis e à jurisdição dos tribunais competentes.",
+      
+      "legal_mediation_title": "Mediação do consumidor",
+      "legal_mediation_text": "Em conformidade com os regulamentos de proteção ao consumidor, oferecemos um serviço de mediação para resolver disputas. Detalhes sobre como acessar este serviço podem ser obtidos entrando em contato com nosso serviço de atendimento ao cliente.",
+      
+      "legal_online_dispute_title": "Resolução de disputas online",
+      "legal_online_dispute_text": "A Comissão Europeia fornece uma plataforma para resolução de disputas online (ODR) que está acessível através do seguinte link:",
+      
+      "legal_governing_law_title": "Lei aplicável",
+      "legal_governing_law_text": "Este site e os serviços oferecidos são regidos pelas leis do país onde a Mondial Relay opera. O uso deste site implica na aceitação desta jurisdição.",
+      
+      "last_updated": "Última atualização"
+    }
+  },
+  "web": {
+    "FR": {
+      "page_title": "Trouver un point relais Mondial Relay",
+      "find_pickup_points_title": "Trouver un point relais près de chez vous",
+      "find_pickup_points_subtitle": "Entrez votre adresse ou votre code postal pour trouver les points relais Mondial Relay les plus proches de vous.",
+      "postal_code": "Code postal",
+      "enter_postal_code_placeholder": "Entrez un code postal",
+      "city": "Ville",
+      "enter_city_placeholder": "Entrez une ville",
+      "country": "Pays",
+      "search": "Rechercher",
+      "all_pickup_points": "Tous les points",
+      "pickup_points": "Points relais",
+      "lockers": "Consignes",
+      "all_types": "Tous les types",
+      "xl_parcels": "Colis XL",
+      "24h_access": "Accès 24h/24",
+      "fresh_products": "Produits frais",
+      "results_for": "Résultats pour",
+      "no_results": "Aucun point relais trouvé pour cette recherche.",
+      "distance": "Distance",
+      "opening_hours": "Horaires",
+      "choose_this_point": "Choisir ce point",
+      "results": "résultats",
+      "locker": "Consigne",
+      "pickup_point": "Point relais",
+      "error_loading_points": "Erreur lors du chargement des points relais.",
+      "monday": "Lundi",
+      "tuesday": "Mardi",
+      "wednesday": "Mercredi",
+      "thursday": "Jeudi",
+      "friday": "Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche",
+      "hours_not_available": "Horaires non disponibles",
+      "variable_hours": "Horaires variables",
+      "not_available": "Non disponible",
+      "closed": "Fermé"
+    },
+    "EN": {
+      "page_title": "Find a Mondial Relay pickup point",
+      "find_pickup_points_title": "Find a pickup point near you",
+      "find_pickup_points_subtitle": "Enter your address or postal code to find the closest Mondial Relay pickup points to your location.",
+      "postal_code": "Postal code",
+      "enter_postal_code_placeholder": "Enter a postal code",
+      "city": "City",
+      "enter_city_placeholder": "Enter a city",
+      "country": "Country",
+      "search": "Search",
+      "all_pickup_points": "All points",
+      "pickup_points": "Pickup points",
+      "lockers": "Lockers",
+      "all_types": "All types",
+      "xl_parcels": "XL parcels",
+      "24h_access": "24h access",
+      "fresh_products": "Fresh products",
+      "results_for": "Results for",
+      "no_results": "No pickup points found for this search.",
+      "distance": "Distance",
+      "opening_hours": "Opening hours",
+      "choose_this_point": "Choose this point",
+      "results": "results",
+      "locker": "Locker",
+      "pickup_point": "Pickup point",
+      "error_loading_points": "Error loading pickup points.",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "hours_not_available": "Hours not available",
+      "variable_hours": "Variable hours",
+      "not_available": "Not available",
+      "closed": "Closed"
+    },
+    "DE": {
+      "page_title": "Mondial Relay Abholpunkt finden",
+      "find_pickup_points_title": "Finden Sie einen Abholpunkt in Ihrer Nähe",
+      "find_pickup_points_subtitle": "Geben Sie Ihre Adresse oder Postleitzahl ein, um die nächstgelegenen Mondial Relay Abholpunkte zu finden.",
+      "postal_code": "Postleitzahl",
+      "enter_postal_code_placeholder": "Postleitzahl eingeben",
+      "city": "Stadt",
+      "enter_city_placeholder": "Stadt eingeben",
+      "country": "Land",
+      "search": "Suchen",
+      "all_pickup_points": "Alle Punkte",
+      "pickup_points": "Abholpunkte",
+      "lockers": "Schließfächer",
+      "all_types": "Alle Typen",
+      "xl_parcels": "XL Pakete",
+      "24h_access": "24h Zugang",
+      "fresh_products": "Frische Produkte",
+      "results_for": "Ergebnisse für",
+      "no_results": "Keine Abholpunkte für diese Suche gefunden.",
+      "distance": "Entfernung",
+      "opening_hours": "Öffnungszeiten",
+      "choose_this_point": "Diesen Punkt wählen",
+      "results": "Ergebnisse",
+      "locker": "Schließfach",
+      "pickup_point": "Abholpunkt",
+      "error_loading_points": "Fehler beim Laden der Abholpunkte.",
+      "monday": "Montag",
+      "tuesday": "Dienstag",
+      "wednesday": "Mittwoch",
+      "thursday": "Donnerstag",
+      "friday": "Freitag",
+      "saturday": "Samstag",
+      "sunday": "Sonntag",
+      "hours_not_available": "Öffnungszeiten nicht verfügbar",
+      "variable_hours": "Variable Öffnungszeiten",
+      "not_available": "Nicht verfügbar",
+      "closed": "Geschlossen"
+    },
+    "ES": {
+      "page_title": "Encontrar un punto de recogida Mondial Relay",
+      "find_pickup_points_title": "Encontrar un punto de recogida cerca de ti",
+      "find_pickup_points_subtitle": "Introduce tu dirección o código postal para encontrar los puntos de recogida Mondial Relay más cercanos a tu ubicación.",
+      "postal_code": "Código postal",
+      "enter_postal_code_placeholder": "Introduce un código postal",
+      "city": "Ciudad",
+      "enter_city_placeholder": "Introduce una ciudad",
+      "country": "País",
+      "search": "Buscar",
+      "all_pickup_points": "Todos los puntos",
+      "pickup_points": "Puntos de recogida",
+      "lockers": "Consignas",
+      "all_types": "Todos los tipos",
+      "xl_parcels": "Paquetes XL",
+      "24h_access": "Acceso 24h",
+      "fresh_products": "Productos frescos",
+      "results_for": "Resultados para",
+      "no_results": "No se encontraron puntos de recogida para esta búsqueda.",
+      "distance": "Distancia",
+      "opening_hours": "Horarios",
+      "choose_this_point": "Elegir este punto",
+      "results": "resultados",
+      "locker": "Consigna",
+      "pickup_point": "Punto de recogida",
+      "error_loading_points": "Error al cargar los puntos de recogida.",
+      "monday": "Lunes",
+      "tuesday": "Martes",
+      "wednesday": "Miércoles",
+      "thursday": "Jueves",
+      "friday": "Viernes",
+      "saturday": "Sábado",
+      "sunday": "Domingo",
+      "hours_not_available": "Horarios no disponibles",
+      "variable_hours": "Horarios variables",
+      "not_available": "No disponible",
+      "closed": "Cerrado"
+    },
+    "IT": {
+      "page_title": "Trova un punto di ritiro Mondial Relay",
+      "find_pickup_points_title": "Trova un punto di ritiro vicino a te",
+      "find_pickup_points_subtitle": "Inserisci il tuo indirizzo o codice postale per trovare i punti di ritiro Mondial Relay più vicini alla tua posizione.",
+      "postal_code": "Codice postale",
+      "enter_postal_code_placeholder": "Inserisci un codice postale",
+      "city": "Città",
+      "enter_city_placeholder": "Inserisci una città",
+      "country": "Paese",
+      "search": "Cerca",
+      "all_pickup_points": "Tutti i punti",
+      "pickup_points": "Punti di ritiro",
+      "lockers": "Armadietti",
+      "all_types": "Tutti i tipi",
+      "xl_parcels": "Pacchi XL",
+      "24h_access": "Accesso 24h",
+      "fresh_products": "Prodotti freschi",
+      "results_for": "Risultati per",
+      "no_results": "Nessun punto di ritiro trovato per questa ricerca.",
+      "distance": "Distanza",
+      "opening_hours": "Orari di apertura",
+      "choose_this_point": "Scegli questo punto",
+      "results": "risultati",
+      "locker": "Armadietto",
+      "pickup_point": "Punto di ritiro",
+      "error_loading_points": "Errore durante il caricamento dei punti di ritiro.",
+      "monday": "Lunedì",
+      "tuesday": "Martedì",
+      "wednesday": "Mercoledì",
+      "thursday": "Giovedì",
+      "friday": "Venerdì",
+      "saturday": "Sabato",
+      "sunday": "Domenica",
+      "hours_not_available": "Orari non disponibili",
+      "variable_hours": "Orari variabili",
+      "not_available": "Non disponibile",
+      "closed": "Chiuso"
+    },
+    "PT": {
+      "page_title": "Encontrar um ponto de recolha Mondial Relay",
+      "find_pickup_points_title": "Encontrar um ponto de recolha perto de si",
+      "find_pickup_points_subtitle": "Introduza o seu endereço ou código postal para encontrar os pontos de recolha Mondial Relay mais próximos da sua localização.",
+      "postal_code": "Código postal",
+      "enter_postal_code_placeholder": "Introduza um código postal",
+      "city": "Cidade",
+      "enter_city_placeholder": "Introduza uma cidade",
+      "country": "País",
+      "search": "Pesquisar",
+      "all_pickup_points": "Todos os pontos",
+      "pickup_points": "Pontos de recolha",
+      "lockers": "Cacifos",
+      "all_types": "Todos os tipos",
+      "xl_parcels": "Encomendas XL",
+      "24h_access": "Acesso 24h",
+      "fresh_products": "Produtos frescos",
+      "results_for": "Resultados para",
+      "no_results": "Nenhum ponto de recolha encontrado para esta pesquisa.",
+      "distance": "Distância",
+      "opening_hours": "Horário de funcionamento",
+      "choose_this_point": "Escolher este ponto",
+      "results": "resultados",
+      "locker": "Cacifo",
+      "pickup_point": "Ponto de recolha",
+      "error_loading_points": "Erro ao carregar pontos de recolha.",
+      "monday": "Segunda-feira",
+      "tuesday": "Terça-feira",
+      "wednesday": "Quarta-feira",
+      "thursday": "Quinta-feira",
+      "friday": "Sexta-feira",
+      "saturday": "Sábado",
+      "sunday": "Domingo",
+      "hours_not_available": "Horário não disponível",
+      "variable_hours": "Horário variável",
+      "not_available": "Não disponível",
+      "closed": "Fechado"
+    },
+    "NL": {
+      "page_title": "Een Mondial Relay afhaalpunt vinden",
+      "find_pickup_points_title": "Vind een afhaalpunt bij u in de buurt",
+      "find_pickup_points_subtitle": "Voer uw adres of postcode in om de dichtstbijzijnde Mondial Relay afhaalpunten bij uw locatie te vinden.",
+      "postal_code": "Postcode",
+      "enter_postal_code_placeholder": "Voer een postcode in",
+      "city": "Plaats",
+      "enter_city_placeholder": "Voer een plaats in",
+      "country": "Land",
+      "search": "Zoeken",
+      "all_pickup_points": "Alle punten",
+      "pickup_points": "Afhaalpunten",
+      "lockers": "Kluisjes",
+      "all_types": "Alle types",
+      "xl_parcels": "XL pakketten",
+      "24h_access": "24-uurs toegang",
+      "fresh_products": "Verse producten",
+      "results_for": "Resultaten voor",
+      "no_results": "Geen afhaalpunten gevonden voor deze zoekopdracht.",
+      "distance": "Afstand",
+      "opening_hours": "Openingstijden",
+      "choose_this_point": "Kies dit punt",
+      "results": "resultaten",
+      "locker": "Kluisje",
+      "pickup_point": "Afhaalpunt",
+      "error_loading_points": "Fout bij het laden van afhaalpunten.",
+      "monday": "Maandag",
+      "tuesday": "Dinsdag",
+      "wednesday": "Woensdag",
+      "thursday": "Donderdag",
+      "friday": "Vrijdag",
+      "saturday": "Zaterdag",
+      "sunday": "Zondag",
+      "hours_not_available": "Openingstijden niet beschikbaar",
+      "variable_hours": "Variabele openingstijden",
+      "not_available": "Niet beschikbaar",
+      "closed": "Gesloten"
+    },
+    "AT": {
+      "page_title": "Mondial Relay Abholstation finden",
+      "find_pickup_points_title": "Finden Sie eine Abholstation in Ihrer Nähe",
+      "find_pickup_points_subtitle": "Geben Sie Ihre Adresse oder Postleitzahl ein, um die nächstgelegenen Mondial Relay Abholstationen zu finden.",
+      "postal_code": "Postleitzahl",
+      "enter_postal_code_placeholder": "Postleitzahl eingeben",
+      "city": "Stadt",
+      "enter_city_placeholder": "Stadt eingeben",
+      "country": "Land",
+      "search": "Suchen",
+      "all_pickup_points": "Alle Stationen",
+      "pickup_points": "Abholstationen",
+      "lockers": "Schließfächer",
+      "all_types": "Alle Typen",
+      "xl_parcels": "XL Pakete",
+      "24h_access": "24h Zugang",
+      "fresh_products": "Frische Produkte",
+      "results_for": "Ergebnisse für",
+      "no_results": "Keine Abholstationen für diese Suche gefunden.",
+      "distance": "Entfernung",
+      "opening_hours": "Öffnungszeiten",
+      "choose_this_point": "Diese Station wählen",
+      "results": "Ergebnisse",
+      "locker": "Schließfach",
+      "pickup_point": "Abholstation",
+      "error_loading_points": "Fehler beim Laden der Abholstationen.",
+      "monday": "Montag",
+      "tuesday": "Dienstag",
+      "wednesday": "Mittwoch",
+      "thursday": "Donnerstag",
+      "friday": "Freitag",
+      "saturday": "Samstag",
+      "sunday": "Sonntag",
+      "hours_not_available": "Öffnungszeiten nicht verfügbar",
+      "variable_hours": "Variable Öffnungszeiten",
+      "not_available": "Nicht verfügbar",
+      "closed": "Geschlossen"
+    }
+  }
+}

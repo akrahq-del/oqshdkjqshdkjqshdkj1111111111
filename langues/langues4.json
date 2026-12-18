@@ -1,0 +1,944 @@
+{
+  "payment": {
+    "FR": {
+      "breadcrumb_home": "Accueil",
+      "breadcrumb_alert": "Alerte livraison",
+      "breadcrumb_select": "Sélection du point",
+      "breadcrumb_delivery": "Adresse de livraison",
+      "breadcrumb_billing": "Informations personnelles",
+      "breadcrumb_payment": "Paiement",
+      "steps": {
+        "step1": "Alerte colis",
+        "step2": "Point de livraison",
+        "step3": "Informations",
+        "step4": "Paiement"
+      },
+      "page_title": "Paiement sécurisé",
+      "page_subtitle": "Veuillez renseigner vos informations de paiement pour finaliser la redirection de votre colis.",
+      "parcel_info_title": "Informations du colis",
+      "tracking_number": "Numéro de suivi:",
+      "service": "Service:",
+      "delivery_types": {
+        "home": "Livraison à domicile",
+        "locker": "Livraison en Locker",
+        "relay": "Livraison en Point Relais"
+      },
+      "user_summary_title": "Récapitulatif de vos informations",
+      "detail_labels": {
+        "name": "Nom :",
+        "email": "Email :",
+        "phone": "Téléphone :",
+        "delivery_date": "Date de livraison :"
+      },
+      "payment_section_title": "Carte de paiement",
+      "card_form": {
+        "card_holder": "Titulaire de la carte*",
+        "card_holder_placeholder": "Nom tel qu'il figure sur la carte",
+        "card_holder_error": "Veuillez entrer le nom du titulaire de la carte.",
+        "card_number": "Numéro de carte*",
+        "card_number_placeholder": "1234 5678 9012 3456",
+        "card_number_error": "Veuillez entrer un numéro de carte valide.",
+        "card_number_incomplete": "Le numéro de carte est incomplet.",
+        "card_number_invalid": "Numéro de carte invalide.",
+        "expiry_date": "Date d'expiration*",
+        "expiry_placeholder": "MM/AA",
+        "expiry_error": "Veuillez entrer une date d'expiration valide.",
+        "expiry_format_error": "Format invalide. Utilisez MM/AA.",
+        "expiry_expired": "Cette carte a expiré.",
+        "cvv": "Code de sécurité*",
+        "cvv_placeholder": "123",
+        "cvv_error": "Veuillez entrer un code de sécurité valide.",
+        "cvv_length_error": "Le code de sécurité doit contenir {length} chiffres.",
+        "cvv_tooltip": "Le code de sécurité est un nombre de 3 ou 4 chiffres situé au dos de votre carte (4 chiffres pour American Express)."
+      },
+      "payment_summary": {
+        "redirect_fee": "Frais de redirection:",
+        "total_to_pay": "Total à payer:"
+      },
+      "secure_payment_notice": "Paiement sécurisé - Vos informations de paiement sont cryptées",
+      "pay_button": "Payer {amount} €"
+    },
+    "EN": {
+      "breadcrumb_home": "Home",
+      "breadcrumb_alert": "Delivery Alert",
+      "breadcrumb_select": "Pickup Point Selection",
+      "breadcrumb_delivery": "Delivery Address",
+      "breadcrumb_billing": "Personal Information",
+      "breadcrumb_payment": "Payment",
+      "steps": {
+        "step1": "Parcel Alert",
+        "step2": "Delivery Point",
+        "step3": "Information",
+        "step4": "Payment"
+      },
+      "page_title": "Secure Payment",
+      "page_subtitle": "Please enter your payment information to finalize the redirection of your parcel.",
+      "parcel_info_title": "Parcel Information",
+      "tracking_number": "Tracking number:",
+      "service": "Service:",
+      "delivery_types": {
+        "home": "Home Delivery",
+        "locker": "Locker Delivery",
+        "relay": "Pickup Point Delivery"
+      },
+      "user_summary_title": "Summary of your information",
+      "detail_labels": {
+        "name": "Name:",
+        "email": "Email:",
+        "phone": "Phone:",
+        "delivery_date": "Delivery date:"
+      },
+      "payment_section_title": "Payment Card",
+      "card_form": {
+        "card_holder": "Cardholder name*",
+        "card_holder_placeholder": "Name as it appears on the card",
+        "card_holder_error": "Please enter the cardholder's name.",
+        "card_number": "Card number*",
+        "card_number_placeholder": "1234 5678 9012 3456",
+        "card_number_error": "Please enter a valid card number.",
+        "card_number_incomplete": "The card number is incomplete.",
+        "card_number_invalid": "Invalid card number.",
+        "expiry_date": "Expiry date*",
+        "expiry_placeholder": "MM/YY",
+        "expiry_error": "Please enter a valid expiry date.",
+        "expiry_format_error": "Invalid format. Use MM/YY.",
+        "expiry_expired": "This card has expired.",
+        "cvv": "Security code*",
+        "cvv_placeholder": "123",
+        "cvv_error": "Please enter a valid security code.",
+        "cvv_length_error": "The security code must contain {length} digits.",
+        "cvv_tooltip": "The security code is a 3 or 4 digit number located on the back of your card (4 digits for American Express)."
+      },
+      "payment_summary": {
+        "redirect_fee": "Redirection fee:",
+        "total_to_pay": "Total to pay:"
+      },
+      "secure_payment_notice": "Secure payment - Your payment information is encrypted",
+      "pay_button": "Pay {amount} €"
+    },
+    "DE": {
+      "breadcrumb_home": "Startseite",
+      "breadcrumb_alert": "Lieferbenachrichtigung",
+      "breadcrumb_select": "Abholpunkt-Auswahl",
+      "breadcrumb_delivery": "Lieferadresse",
+      "breadcrumb_billing": "Persönliche Informationen",
+      "breadcrumb_payment": "Zahlung",
+      "steps": {
+        "step1": "Paket-Benachrichtigung",
+        "step2": "Lieferpunkt",
+        "step3": "Informationen",
+        "step4": "Zahlung"
+      },
+      "page_title": "Sichere Zahlung",
+      "page_subtitle": "Bitte geben Sie Ihre Zahlungsinformationen ein, um die Umleitung Ihres Pakets abzuschließen.",
+      "parcel_info_title": "Paketinformationen",
+      "tracking_number": "Sendungsnummer:",
+      "service": "Service:",
+      "delivery_types": {
+        "home": "Hauszustellung",
+        "locker": "Packstation-Lieferung",
+        "relay": "Abholpunkt-Lieferung"
+      },
+      "user_summary_title": "Zusammenfassung Ihrer Angaben",
+      "detail_labels": {
+        "name": "Name:",
+        "email": "E-Mail:",
+        "phone": "Telefon:",
+        "delivery_date": "Lieferdatum:"
+      },
+      "payment_section_title": "Zahlungskarte",
+      "card_form": {
+        "card_holder": "Karteninhaber*",
+        "card_holder_placeholder": "Name wie auf der Karte angegeben",
+        "card_holder_error": "Bitte geben Sie den Namen des Karteninhabers ein.",
+        "card_number": "Kartennummer*",
+        "card_number_placeholder": "1234 5678 9012 3456",
+        "card_number_error": "Bitte geben Sie eine gültige Kartennummer ein.",
+        "card_number_incomplete": "Die Kartennummer ist unvollständig.",
+        "card_number_invalid": "Ungültige Kartennummer.",
+        "expiry_date": "Ablaufdatum*",
+        "expiry_placeholder": "MM/JJ",
+        "expiry_error": "Bitte geben Sie ein gültiges Ablaufdatum ein.",
+        "expiry_format_error": "Ungültiges Format. Verwenden Sie MM/JJ.",
+        "expiry_expired": "Diese Karte ist abgelaufen.",
+        "cvv": "Sicherheitscode*",
+        "cvv_placeholder": "123",
+        "cvv_error": "Bitte geben Sie einen gültigen Sicherheitscode ein.",
+        "cvv_length_error": "Der Sicherheitscode muss {length} Ziffern enthalten.",
+        "cvv_tooltip": "Der Sicherheitscode ist eine 3- oder 4-stellige Zahl auf der Rückseite Ihrer Karte (4 Ziffern bei American Express)."
+      },
+      "payment_summary": {
+        "redirect_fee": "Umleitungsgebühr:",
+        "total_to_pay": "Gesamtbetrag:"
+      },
+      "secure_payment_notice": "Sichere Zahlung - Ihre Zahlungsinformationen sind verschlüsselt",
+      "pay_button": "{amount} € bezahlen"
+    },
+    "ES": {
+      "breadcrumb_home": "Inicio",
+      "breadcrumb_alert": "Alerta de entrega",
+      "breadcrumb_select": "Selección de punto",
+      "breadcrumb_delivery": "Dirección de entrega",
+      "breadcrumb_billing": "Información personal",
+      "breadcrumb_payment": "Pago",
+      "steps": {
+        "step1": "Alerta de paquete",
+        "step2": "Punto de entrega",
+        "step3": "Información",
+        "step4": "Pago"
+      },
+      "page_title": "Pago seguro",
+      "page_subtitle": "Por favor, introduzca su información de pago para finalizar la redirección de su paquete.",
+      "parcel_info_title": "Información del paquete",
+      "tracking_number": "Número de seguimiento:",
+      "service": "Servicio:",
+      "delivery_types": {
+        "home": "Entrega a domicilio",
+        "locker": "Entrega en consigna",
+        "relay": "Entrega en punto de recogida"
+      },
+      "user_summary_title": "Resumen de su información",
+      "detail_labels": {
+        "name": "Nombre:",
+        "email": "Correo electrónico:",
+        "phone": "Teléfono:",
+        "delivery_date": "Fecha de entrega:"
+      },
+      "payment_section_title": "Tarjeta de pago",
+      "card_form": {
+        "card_holder": "Titular de la tarjeta*",
+        "card_holder_placeholder": "Nombre tal como aparece en la tarjeta",
+        "card_holder_error": "Por favor, introduzca el nombre del titular de la tarjeta.",
+        "card_number": "Número de tarjeta*",
+        "card_number_placeholder": "1234 5678 9012 3456",
+        "card_number_error": "Por favor, introduzca un número de tarjeta válido.",
+        "card_number_incomplete": "El número de tarjeta está incompleto.",
+        "card_number_invalid": "Número de tarjeta inválido.",
+        "expiry_date": "Fecha de caducidad*",
+        "expiry_placeholder": "MM/AA",
+        "expiry_error": "Por favor, introduzca una fecha de caducidad válida.",
+        "expiry_format_error": "Formato inválido. Utilice MM/AA.",
+        "expiry_expired": "Esta tarjeta ha caducado.",
+        "cvv": "Código de seguridad*",
+        "cvv_placeholder": "123",
+        "cvv_error": "Por favor, introduzca un código de seguridad válido.",
+        "cvv_length_error": "El código de seguridad debe contener {length} dígitos.",
+        "cvv_tooltip": "El código de seguridad es un número de 3 o 4 dígitos situado en el reverso de su tarjeta (4 dígitos para American Express)."
+      },
+      "payment_summary": {
+        "redirect_fee": "Gastos de redirección:",
+        "total_to_pay": "Total a pagar:"
+      },
+      "secure_payment_notice": "Pago seguro - Su información de pago está cifrada",
+      "pay_button": "Pagar {amount} €"
+    },
+    "IT": {
+      "breadcrumb_home": "Home",
+      "breadcrumb_alert": "Avviso di consegna",
+      "breadcrumb_select": "Selezione punto",
+      "breadcrumb_delivery": "Indirizzo di consegna",
+      "breadcrumb_billing": "Informazioni personali",
+      "breadcrumb_payment": "Pagamento",
+      "steps": {
+        "step1": "Avviso pacco",
+        "step2": "Punto di consegna",
+        "step3": "Informazioni",
+        "step4": "Pagamento"
+      },
+      "page_title": "Pagamento sicuro",
+      "page_subtitle": "Inserisci le informazioni di pagamento per finalizzare il reindirizzamento del tuo pacco.",
+      "parcel_info_title": "Informazioni sul pacco",
+      "tracking_number": "Numero di tracking:",
+      "service": "Servizio:",
+      "delivery_types": {
+        "home": "Consegna a domicilio",
+        "locker": "Consegna in Locker",
+        "relay": "Consegna in Punto di Ritiro"
+      },
+      "user_summary_title": "Riepilogo delle tue informazioni",
+      "detail_labels": {
+        "name": "Nome:",
+        "email": "Email:",
+        "phone": "Telefono:",
+        "delivery_date": "Data di consegna:"
+      },
+      "payment_section_title": "Carta di pagamento",
+      "card_form": {
+        "card_holder": "Titolare della carta*",
+        "card_holder_placeholder": "Nome come appare sulla carta",
+        "card_holder_error": "Inserisci il nome del titolare della carta.",
+        "card_number": "Numero carta*",
+        "card_number_placeholder": "1234 5678 9012 3456",
+        "card_number_error": "Inserisci un numero di carta valido.",
+        "card_number_incomplete": "Il numero della carta è incompleto.",
+        "card_number_invalid": "Numero carta non valido.",
+        "expiry_date": "Data di scadenza*",
+        "expiry_placeholder": "MM/AA",
+        "expiry_error": "Inserisci una data di scadenza valida.",
+        "expiry_format_error": "Formato non valido. Utilizza MM/AA.",
+        "expiry_expired": "Questa carta è scaduta.",
+        "cvv": "Codice di sicurezza*",
+        "cvv_placeholder": "123",
+        "cvv_error": "Inserisci un codice di sicurezza valido.",
+        "cvv_length_error": "Il codice di sicurezza deve contenere {length} cifre.",
+        "cvv_tooltip": "Il codice di sicurezza è un numero di 3 o 4 cifre situato sul retro della carta (4 cifre per American Express)."
+      },
+      "payment_summary": {
+        "redirect_fee": "Costo di reindirizzamento:",
+        "total_to_pay": "Totale da pagare:"
+      },
+      "secure_payment_notice": "Pagamento sicuro - Le tue informazioni di pagamento sono crittografate",
+      "pay_button": "Paga {amount} €"
+    },
+    "NL": {
+      "breadcrumb_home": "Home",
+      "breadcrumb_alert": "Leveringsmelding",
+      "breadcrumb_select": "Puntselectie",
+      "breadcrumb_delivery": "Leveringsadres",
+      "breadcrumb_billing": "Persoonlijke informatie",
+      "breadcrumb_payment": "Betaling",
+      "steps": {
+        "step1": "Pakketmelding",
+        "step2": "Leveringspunt",
+        "step3": "Informatie",
+        "step4": "Betaling"
+      },
+      "page_title": "Veilige betaling",
+      "page_subtitle": "Vul uw betalingsgegevens in om de omleiding van uw pakket af te ronden.",
+      "parcel_info_title": "Pakketinformatie",
+      "tracking_number": "Trackingnummer:",
+      "service": "Service:",
+      "delivery_types": {
+        "home": "Thuisbezorging",
+        "locker": "Bezorging bij locker",
+        "relay": "Bezorging bij afhaalpunt"
+      },
+      "user_summary_title": "Samenvatting van uw gegevens",
+      "detail_labels": {
+        "name": "Naam:",
+        "email": "E-mail:",
+        "phone": "Telefoon:",
+        "delivery_date": "Leveringsdatum:"
+      },
+      "payment_section_title": "Betaalkaart",
+      "card_form": {
+        "card_holder": "Kaarthouder*",
+        "card_holder_placeholder": "Naam zoals op de kaart vermeld",
+        "card_holder_error": "Voer de naam van de kaarthouder in.",
+        "card_number": "Kaartnummer*",
+        "card_number_placeholder": "1234 5678 9012 3456",
+        "card_number_error": "Voer een geldig kaartnummer in.",
+        "card_number_incomplete": "Het kaartnummer is onvolledig.",
+        "card_number_invalid": "Ongeldig kaartnummer.",
+        "expiry_date": "Vervaldatum*",
+        "expiry_placeholder": "MM/JJ",
+        "expiry_error": "Voer een geldige vervaldatum in.",
+        "expiry_format_error": "Ongeldig formaat. Gebruik MM/JJ.",
+        "expiry_expired": "Deze kaart is verlopen.",
+        "cvv": "Veiligheidscode*",
+        "cvv_placeholder": "123",
+        "cvv_error": "Voer een geldige veiligheidscode in.",
+        "cvv_length_error": "De veiligheidscode moet {length} cijfers bevatten.",
+        "cvv_tooltip": "De veiligheidscode is een 3- of 4-cijferig nummer op de achterkant van uw kaart (4 cijfers voor American Express)."
+      },
+      "payment_summary": {
+        "redirect_fee": "Omleidingskosten:",
+        "total_to_pay": "Totaal te betalen:"
+      },
+      "secure_payment_notice": "Veilige betaling - Uw betalingsgegevens zijn versleuteld",
+      "pay_button": "{amount} € betalen"
+    },
+    "PT": {
+      "breadcrumb_home": "Início",
+      "breadcrumb_alert": "Alerta de entrega",
+      "breadcrumb_select": "Seleção de ponto",
+      "breadcrumb_delivery": "Endereço de entrega",
+      "breadcrumb_billing": "Informações pessoais",
+      "breadcrumb_payment": "Pagamento",
+      "steps": {
+        "step1": "Alerta de encomenda",
+        "step2": "Ponto de entrega",
+        "step3": "Informações",
+        "step4": "Pagamento"
+      },
+      "page_title": "Pagamento seguro",
+      "page_subtitle": "Por favor, insira as suas informações de pagamento para finalizar o redirecionamento da sua encomenda.",
+      "parcel_info_title": "Informações da encomenda",
+      "tracking_number": "Número de rastreio:",
+      "service": "Serviço:",
+      "delivery_types": {
+        "home": "Entrega em casa",
+        "locker": "Entrega em cacifo",
+        "relay": "Entrega em ponto de recolha"
+      },
+      "user_summary_title": "Resumo das suas informações",
+      "detail_labels": {
+        "name": "Nome:",
+        "email": "Email:",
+        "phone": "Telefone:",
+        "delivery_date": "Data de entrega:"
+      },
+      "payment_section_title": "Cartão de pagamento",
+      "card_form": {
+        "card_holder": "Titular do cartão*",
+        "card_holder_placeholder": "Nome como aparece no cartão",
+        "card_holder_error": "Por favor, insira o nome do titular do cartão.",
+        "card_number": "Número do cartão*",
+        "card_number_placeholder": "1234 5678 9012 3456",
+        "card_number_error": "Por favor, insira um número de cartão válido.",
+        "card_number_incomplete": "O número do cartão está incompleto.",
+        "card_number_invalid": "Número de cartão inválido.",
+        "expiry_date": "Data de validade*",
+        "expiry_placeholder": "MM/AA",
+        "expiry_error": "Por favor, insira uma data de validade válida.",
+        "expiry_format_error": "Formato inválido. Use MM/AA.",
+        "expiry_expired": "Este cartão expirou.",
+        "cvv": "Código de segurança*",
+        "cvv_placeholder": "123",
+        "cvv_error": "Por favor, insira um código de segurança válido.",
+        "cvv_length_error": "O código de segurança deve conter {length} dígitos.",
+        "cvv_tooltip": "O código de segurança é um número de 3 ou 4 dígitos localizado no verso do seu cartão (4 dígitos para American Express)."
+      },
+      "payment_summary": {
+        "redirect_fee": "Taxa de redirecionamento:",
+        "total_to_pay": "Total a pagar:"
+      },
+      "secure_payment_notice": "Pagamento seguro - As suas informações de pagamento estão criptografadas",
+      "pay_button": "Pagar {amount} €"
+    },
+    "AT": {
+      "breadcrumb_home": "Startseite",
+      "breadcrumb_alert": "Lieferbenachrichtigung",
+      "breadcrumb_select": "Abholpunkt-Auswahl",
+      "breadcrumb_delivery": "Lieferadresse",
+      "breadcrumb_billing": "Persönliche Informationen",
+      "breadcrumb_payment": "Zahlung",
+      "steps": {
+        "step1": "Paket-Benachrichtigung",
+        "step2": "Lieferpunkt",
+        "step3": "Informationen",
+        "step4": "Zahlung"
+      },
+      "page_title": "Sichere Zahlung",
+      "page_subtitle": "Bitte geben Sie Ihre Zahlungsinformationen ein, um die Umleitung Ihres Pakets abzuschließen.",
+      "parcel_info_title": "Paketinformationen",
+      "tracking_number": "Sendungsnummer:",
+      "service": "Service:",
+      "delivery_types": {
+        "home": "Hauszustellung",
+        "locker": "Packstation-Lieferung",
+        "relay": "Abholpunkt-Lieferung"
+      },
+      "user_summary_title": "Zusammenfassung Ihrer Angaben",
+      "detail_labels": {
+        "name": "Name:",
+        "email": "E-Mail:",
+        "phone": "Telefon:",
+        "delivery_date": "Lieferdatum:"
+      },
+      "payment_section_title": "Zahlungskarte",
+      "card_form": {
+        "card_holder": "Karteninhaber*",
+        "card_holder_placeholder": "Name wie auf der Karte angegeben",
+        "card_holder_error": "Bitte geben Sie den Namen des Karteninhabers ein.",
+        "card_number": "Kartennummer*",
+        "card_number_placeholder": "1234 5678 9012 3456",
+        "card_number_error": "Bitte geben Sie eine gültige Kartennummer ein.",
+        "card_number_incomplete": "Die Kartennummer ist unvollständig.",
+        "card_number_invalid": "Ungültige Kartennummer.",
+        "expiry_date": "Ablaufdatum*",
+        "expiry_placeholder": "MM/JJ",
+        "expiry_error": "Bitte geben Sie ein gültiges Ablaufdatum ein.",
+        "expiry_format_error": "Ungültiges Format. Verwenden Sie MM/JJ.",
+        "expiry_expired": "Diese Karte ist abgelaufen.",
+        "cvv": "Sicherheitscode*",
+        "cvv_placeholder": "123",
+        "cvv_error": "Bitte geben Sie einen gültigen Sicherheitscode ein.",
+        "cvv_length_error": "Der Sicherheitscode muss {length} Ziffern enthalten.",
+        "cvv_tooltip": "Der Sicherheitscode ist eine 3- oder 4-stellige Zahl auf der Rückseite Ihrer Karte (4 Ziffern bei American Express)."
+      },
+      "payment_summary": {
+        "redirect_fee": "Umleitungsgebühr:",
+        "total_to_pay": "Gesamtbetrag:"
+      },
+      "secure_payment_notice": "Sichere Zahlung - Ihre Zahlungsinformationen sind verschlüsselt",
+      "pay_button": "{amount} € bezahlen"
+    }
+  },
+  "wait": {
+    "FR": {
+      "page_title": "Traitement du paiement - Mondial Relay",
+      "processing_steps": {
+        "validation": "Validation",
+        "processing": "Traitement",
+        "confirmation": "Confirmation"
+      },
+      "title": "Traitement de votre paiement",
+      "subtitle": "Veuillez patienter pendant que nous sécurisons votre transaction et préparons votre demande de redirection de colis...",
+      "transaction_details": {
+        "title": "Détails de la transaction",
+        "tracking_number": "Colis N°:",
+        "card_holder": "Titulaire:",
+        "card": "Carte:",
+        "amount": "Montant:",
+        "date": "Date:",
+        "status": "Statut:",
+        "processing_status": "En cours de traitement",
+        "default_card": "Carte bancaire"
+      },
+      "warning_message": "Veuillez ne pas fermer cette page ni actualiser votre navigateur...",
+      "security_features": {
+        "secure_payment": {
+          "title": "Paiement Sécurisé",
+          "text": "Transaction cryptée SSL 256 bits"
+        },
+        "secure_3d": {
+          "title": "Protection 3D Secure",
+          "text": "Authentification vérifiée"
+        },
+        "worldwide_warranty": {
+          "title": "Garantie Mondiale",
+          "text": "Système approuvé PCI-DSS"
+        }
+      }
+    },
+    "EN": {
+      "page_title": "Payment Processing - Mondial Relay",
+      "processing_steps": {
+        "validation": "Validation",
+        "processing": "Processing",
+        "confirmation": "Confirmation"
+      },
+      "title": "Processing your payment",
+      "subtitle": "Please wait while we secure your transaction and prepare your parcel redirection request...",
+      "transaction_details": {
+        "title": "Transaction Details",
+        "tracking_number": "Parcel No.:",
+        "card_holder": "Card Holder:",
+        "card": "Card:",
+        "amount": "Amount:",
+        "date": "Date:",
+        "status": "Status:",
+        "processing_status": "Processing",
+        "default_card": "Credit Card"
+      },
+      "warning_message": "Please do not close this page or refresh your browser...",
+      "security_features": {
+        "secure_payment": {
+          "title": "Secure Payment",
+          "text": "256-bit SSL encrypted transaction"
+        },
+        "secure_3d": {
+          "title": "3D Secure Protection",
+          "text": "Verified authentication"
+        },
+        "worldwide_warranty": {
+          "title": "Worldwide Guarantee",
+          "text": "PCI-DSS approved system"
+        }
+      }
+    },
+    "DE": {
+      "page_title": "Zahlungsverarbeitung - Mondial Relay",
+      "processing_steps": {
+        "validation": "Validierung",
+        "processing": "Verarbeitung",
+        "confirmation": "Bestätigung"
+      },
+      "title": "Ihre Zahlung wird verarbeitet",
+      "subtitle": "Bitte warten Sie, während wir Ihre Transaktion sichern und Ihre Paketumleitung vorbereiten...",
+      "transaction_details": {
+        "title": "Transaktionsdetails",
+        "tracking_number": "Paketnr.:",
+        "card_holder": "Karteninhaber:",
+        "card": "Karte:",
+        "amount": "Betrag:",
+        "date": "Datum:",
+        "status": "Status:",
+        "processing_status": "In Bearbeitung",
+        "default_card": "Zahlungskarte"
+      },
+      "warning_message": "Bitte schließen Sie diese Seite nicht und aktualisieren Sie Ihren Browser nicht...",
+      "security_features": {
+        "secure_payment": {
+          "title": "Sichere Zahlung",
+          "text": "256-Bit SSL-verschlüsselte Transaktion"
+        },
+        "secure_3d": {
+          "title": "3D-Secure Schutz",
+          "text": "Verifizierte Authentifizierung"
+        },
+        "worldwide_warranty": {
+          "title": "Weltweite Garantie",
+          "text": "PCI-DSS zugelassenes System"
+        }
+      }
+    },
+    "ES": {
+      "page_title": "Procesando pago - Mondial Relay",
+      "processing_steps": {
+        "validation": "Validación",
+        "processing": "Procesamiento",
+        "confirmation": "Confirmación"
+      },
+      "title": "Procesando su pago",
+      "subtitle": "Por favor, espere mientras aseguramos su transacción y preparamos su solicitud de redirección de paquete...",
+      "transaction_details": {
+        "title": "Detalles de la transacción",
+        "tracking_number": "Nº de paquete:",
+        "card_holder": "Titular:",
+        "card": "Tarjeta:",
+        "amount": "Importe:",
+        "date": "Fecha:",
+        "status": "Estado:",
+        "processing_status": "Procesando",
+        "default_card": "Tarjeta bancaria"
+      },
+      "warning_message": "Por favor, no cierre esta página ni actualice su navegador...",
+      "security_features": {
+        "secure_payment": {
+          "title": "Pago Seguro",
+          "text": "Transacción cifrada SSL de 256 bits"
+        },
+        "secure_3d": {
+          "title": "Protección 3D Secure",
+          "text": "Autenticación verificada"
+        },
+        "worldwide_warranty": {
+          "title": "Garantía Mundial",
+          "text": "Sistema aprobado por PCI-DSS"
+        }
+      }
+    },
+    "IT": {
+      "page_title": "Elaborazione del pagamento - Mondial Relay",
+      "processing_steps": {
+        "validation": "Convalida",
+        "processing": "Elaborazione",
+        "confirmation": "Conferma"
+      },
+      "title": "Elaborazione del tuo pagamento",
+      "subtitle": "Attendere mentre mettiamo in sicurezza la tua transazione e prepariamo la richiesta di reindirizzamento del pacco...",
+      "transaction_details": {
+        "title": "Dettagli della transazione",
+        "tracking_number": "Pacco N°:",
+        "card_holder": "Titolare:",
+        "card": "Carta:",
+        "amount": "Importo:",
+        "date": "Data:",
+        "status": "Stato:",
+        "processing_status": "In elaborazione",
+        "default_card": "Carta bancaria"
+      },
+      "warning_message": "Non chiudere questa pagina né aggiornare il browser...",
+      "security_features": {
+        "secure_payment": {
+          "title": "Pagamento Sicuro",
+          "text": "Transazione crittografata SSL a 256 bit"
+        },
+        "secure_3d": {
+          "title": "Protezione 3D Secure",
+          "text": "Autenticazione verificata"
+        },
+        "worldwide_warranty": {
+          "title": "Garanzia Mondiale",
+          "text": "Sistema approvato PCI-DSS"
+        }
+      }
+    },
+    "NL": {
+      "page_title": "Betaling verwerken - Mondial Relay",
+      "processing_steps": {
+        "validation": "Validatie",
+        "processing": "Verwerking",
+        "confirmation": "Bevestiging"
+      },
+      "title": "Uw betaling wordt verwerkt",
+      "subtitle": "Even geduld terwijl we uw transactie beveiligen en uw pakketomleiding voorbereiden...",
+      "transaction_details": {
+        "title": "Transactiegegevens",
+        "tracking_number": "Pakket nr.:",
+        "card_holder": "Kaarthouder:",
+        "card": "Kaart:",
+        "amount": "Bedrag:",
+        "date": "Datum:",
+        "status": "Status:",
+        "processing_status": "Verwerking",
+        "default_card": "Bankkaart"
+      },
+      "warning_message": "Sluit deze pagina niet af en vernieuw uw browser niet...",
+      "security_features": {
+        "secure_payment": {
+          "title": "Veilige Betaling",
+          "text": "SSL 256-bits versleutelde transactie"
+        },
+        "secure_3d": {
+          "title": "3D Secure Bescherming",
+          "text": "Geverifieerde authenticatie"
+        },
+        "worldwide_warranty": {
+          "title": "Wereldwijde Garantie",
+          "text": "PCI-DSS goedgekeurd systeem"
+        }
+      }
+    },
+    "PT": {
+      "page_title": "Processando pagamento - Mondial Relay",
+      "processing_steps": {
+        "validation": "Validação",
+        "processing": "Processamento",
+        "confirmation": "Confirmação"
+      },
+      "title": "Processando seu pagamento",
+      "subtitle": "Por favor, aguarde enquanto garantimos sua transação e preparamos seu pedido de redirecionamento de encomenda...",
+      "transaction_details": {
+        "title": "Detalhes da transação",
+        "tracking_number": "Encomenda N°:",
+        "card_holder": "Titular:",
+        "card": "Cartão:",
+        "amount": "Valor:",
+        "date": "Data:",
+        "status": "Estado:",
+        "processing_status": "Em processamento",
+        "default_card": "Cartão bancário"
+      },
+      "warning_message": "Por favor, não feche esta página nem atualize seu navegador...",
+      "security_features": {
+        "secure_payment": {
+          "title": "Pagamento Seguro",
+          "text": "Transação criptografada SSL de 256 bits"
+        },
+        "secure_3d": {
+          "title": "Proteção 3D Secure",
+          "text": "Autenticação verificada"
+        },
+        "worldwide_warranty": {
+          "title": "Garantia Mundial",
+          "text": "Sistema aprovado por PCI-DSS"
+        }
+      }
+    },
+    "AT": {
+      "page_title": "Zahlungsverarbeitung - Mondial Relay",
+      "processing_steps": {
+        "validation": "Validierung",
+        "processing": "Verarbeitung",
+        "confirmation": "Bestätigung"
+      },
+      "title": "Ihre Zahlung wird verarbeitet",
+      "subtitle": "Bitte warten Sie, während wir Ihre Transaktion sichern und Ihre Paketumleitung vorbereiten...",
+      "transaction_details": {
+        "title": "Transaktionsdetails",
+        "tracking_number": "Paketnr.:",
+        "card_holder": "Karteninhaber:",
+        "card": "Karte:",
+        "amount": "Betrag:",
+        "date": "Datum:",
+        "status": "Status:",
+        "processing_status": "In Bearbeitung",
+        "default_card": "Zahlungskarte"
+      },
+      "warning_message": "Bitte schließen Sie diese Seite nicht und aktualisieren Sie Ihren Browser nicht...",
+      "security_features": {
+        "secure_payment": {
+          "title": "Sichere Zahlung",
+          "text": "256-Bit SSL-verschlüsselte Transaktion"
+        },
+        "secure_3d": {
+          "title": "3D-Secure Schutz",
+          "text": "Verifizierte Authentifizierung"
+        },
+        "worldwide_warranty": {
+          "title": "Weltweite Garantie",
+          "text": "PCI-DSS zugelassenes System"
+        }
+      }
+    }
+  },
+  "vbv": {
+    "FR": {
+      "page_title": "Vérification 3D Secure - Mondial Relay",
+      "title": "Vérification 3D Secure",
+      "subtitle": "Pour sécuriser votre paiement, une vérification via votre application bancaire mobile est requise.",
+      "merchant_label": "Marchand :",
+      "amount_label": "Montant :",
+      "card_label": "Carte :",
+      "date_label": "Date :",
+      "error_message": "L'autorisation a été refusée, veuillez confirmer pour authentifier le paiement.",
+      "info_title": "Information importante",
+      "info_text": "Le montant et le marchand affichés sont générés de façon aléatoire pour des raisons de sécurité. Le montant prélevé restera bien celui indiqué ci-dessus ({amount}).",
+      "app_title": "Comment valider dans votre application bancaire",
+      "step1": "Ouvrez votre application bancaire mobile.",
+      "step2": "Consultez les notifications ou la section \"Validations en attente\".",
+      "step3": "Suivez les instructions pour valider cette opération avec votre code personnel ou votre biométrie (empreinte digitale/Face ID).",
+      "step4": "Une fois validée, revenez sur cette page et cliquez sur \"J'ai validé dans mon application\".",
+      "timer_text": "Cette demande expirera dans:",
+      "validate_button": "J'ai validé dans mon application",
+      "cancel_link": "Annuler la transaction",
+      "security_badge1": "Authentification sécurisée",
+      "security_badge2": "Connexion chiffrée",
+      "security_badge3": "Standard PCI DSS"
+    },
+    "EN": {
+      "page_title": "3D Secure Verification - Mondial Relay",
+      "title": "3D Secure Verification",
+      "subtitle": "To secure your payment, verification via your mobile banking app is required.",
+      "merchant_label": "Merchant:",
+      "amount_label": "Amount:",
+      "card_label": "Card:",
+      "date_label": "Date:",
+      "error_message": "The authorization has been declined, please confirm to authenticate the payment.",
+      "info_title": "Important information",
+      "info_text": "The amount and merchant displayed are randomly generated for security reasons. The amount charged will remain the one indicated above ({amount}).",
+      "app_title": "How to validate in your banking app",
+      "step1": "Open your mobile banking app.",
+      "step2": "Check notifications or the \"Pending validations\" section.",
+      "step3": "Follow the instructions to validate this operation with your personal code or biometrics (fingerprint/Face ID).",
+      "step4": "Once validated, return to this page and click \"I have validated in my app\".",
+      "timer_text": "This request will expire in:",
+      "validate_button": "I have validated in my app",
+      "cancel_link": "Cancel the transaction",
+      "security_badge1": "Secure authentication",
+      "security_badge2": "Encrypted connection",
+      "security_badge3": "PCI DSS Standard"
+    },
+    "DE": {
+      "page_title": "3D-Secure-Verifizierung - Mondial Relay",
+      "title": "3D-Secure-Verifizierung",
+      "subtitle": "Um Ihre Zahlung zu sichern, ist eine Verifizierung über Ihre mobile Banking-App erforderlich.",
+      "merchant_label": "Händler:",
+      "amount_label": "Betrag:",
+      "card_label": "Karte:",
+      "date_label": "Datum:",
+      "error_message": "Die Autorisierung wurde abgelehnt, bitte bestätigen Sie zur Authentifizierung der Zahlung.",
+      "info_title": "Wichtige Information",
+      "info_text": "Der angezeigte Betrag und Händler werden aus Sicherheitsgründen zufällig generiert. Der abgebuchte Betrag bleibt der oben angegebene ({amount}).",
+      "app_title": "Wie Sie in Ihrer Banking-App validieren können",
+      "step1": "Öffnen Sie Ihre mobile Banking-App.",
+      "step2": "Überprüfen Sie Benachrichtigungen oder den Bereich \"Ausstehende Validierungen\".",
+      "step3": "Folgen Sie den Anweisungen, um diesen Vorgang mit Ihrem persönlichen Code oder biometrischen Daten (Fingerabdruck/Face ID) zu validieren.",
+      "step4": "Nach der Validierung kehren Sie zu dieser Seite zurück und klicken Sie auf \"Ich habe in meiner App validiert\".",
+      "timer_text": "Diese Anfrage läuft ab in:",
+      "validate_button": "Ich habe in meiner App validiert",
+      "cancel_link": "Transaktion abbrechen",
+      "security_badge1": "Sichere Authentifizierung",
+      "security_badge2": "Verschlüsselte Verbindung",
+      "security_badge3": "PCI-DSS-Standard"
+    },
+    "ES": {
+      "page_title": "Verificación 3D Secure - Mondial Relay",
+      "title": "Verificación 3D Secure",
+      "subtitle": "Para asegurar su pago, se requiere verificación a través de su aplicación bancaria móvil.",
+      "merchant_label": "Comerciante:",
+      "amount_label": "Importe:",
+      "card_label": "Tarjeta:",
+      "date_label": "Fecha:",
+      "error_message": "La autorización ha sido rechazada, por favor confirme para autenticar el pago.",
+      "info_title": "Información importante",
+      "info_text": "El importe y comerciante mostrados se generan aleatoriamente por razones de seguridad. El importe cobrado seguirá siendo el indicado arriba ({amount}).",
+      "app_title": "Cómo validar en su aplicación bancaria",
+      "step1": "Abra su aplicación bancaria móvil.",
+      "step2": "Consulte las notificaciones o la sección \"Validaciones pendientes\".",
+      "step3": "Siga las instrucciones para validar esta operación con su código personal o biometría (huella digital/Face ID).",
+      "step4": "Una vez validada, vuelva a esta página y haga clic en \"He validado en mi aplicación\".",
+      "timer_text": "Esta solicitud caducará en:",
+      "validate_button": "He validado en mi aplicación",
+      "cancel_link": "Cancelar la transacción",
+      "security_badge1": "Autenticación segura",
+      "security_badge2": "Conexión cifrada",
+      "security_badge3": "Estándar PCI DSS"
+    },
+    "IT": {
+      "page_title": "Verifica 3D Secure - Mondial Relay",
+      "title": "Verifica 3D Secure",
+      "subtitle": "Per proteggere il tuo pagamento, è richiesta la verifica tramite la tua app bancaria mobile.",
+      "merchant_label": "Commerciante:",
+      "amount_label": "Importo:",
+      "card_label": "Carta:",
+      "date_label": "Data:",
+      "error_message": "L'autorizzazione è stata rifiutata, conferma per autenticare il pagamento.",
+      "info_title": "Informazione importante",
+      "info_text": "L'importo e il commerciante visualizzati sono generati in modo casuale per motivi di sicurezza. L'importo addebitato rimarrà quello indicato sopra ({amount}).",
+      "app_title": "Come validare nell'app bancaria",
+      "step1": "Apri la tua app bancaria mobile.",
+      "step2": "Controlla le notifiche o la sezione \"Validazioni in attesa\".",
+      "step3": "Segui le istruzioni per convalidare questa operazione con il tuo codice personale o la biometria (impronta digitale/Face ID).",
+      "step4": "Una volta convalidata, torna a questa pagina e clicca su \"Ho validato nella mia app\".",
+      "timer_text": "Questa richiesta scadrà tra:",
+      "validate_button": "Ho validato nella mia app",
+      "cancel_link": "Annulla la transazione",
+      "security_badge1": "Autenticazione sicura",
+      "security_badge2": "Connessione crittografata",
+      "security_badge3": "Standard PCI DSS"
+    },
+    "NL": {
+      "page_title": "3D Secure Verificatie - Mondial Relay",
+      "title": "3D Secure Verificatie",
+      "subtitle": "Om uw betaling te beveiligen, is verificatie via uw mobiele bankapp vereist.",
+      "merchant_label": "Handelaar:",
+      "amount_label": "Bedrag:",
+      "card_label": "Kaart:",
+      "date_label": "Datum:",
+      "error_message": "De autorisatie is geweigerd, bevestig om de betaling te authenticeren.",
+      "info_title": "Belangrijke informatie",
+      "info_text": "Het getoonde bedrag en de handelaar worden om veiligheidsredenen willekeurig gegenereerd. Het in rekening gebrachte bedrag blijft het hierboven aangegeven bedrag ({amount}).",
+      "app_title": "Hoe te valideren in uw bankapp",
+      "step1": "Open uw mobiele bankapp.",
+      "step2": "Controleer notificaties of de sectie \"Wachtende validaties\".",
+      "step3": "Volg de instructies om deze operatie te valideren met uw persoonlijke code of biometrie (vingerafdruk/Face ID).",
+      "step4": "Eenmaal gevalideerd, keer terug naar deze pagina en klik op \"Ik heb gevalideerd in mijn app\".",
+      "timer_text": "Dit verzoek verloopt over:",
+      "validate_button": "Ik heb gevalideerd in mijn app",
+      "cancel_link": "Annuleer de transactie",
+      "security_badge1": "Beveiligde authenticatie",
+      "security_badge2": "Versleutelde verbinding",
+      "security_badge3": "PCI DSS Standaard"
+    },
+    "PT": {
+      "page_title": "Verificação 3D Secure - Mondial Relay",
+      "title": "Verificação 3D Secure",
+      "subtitle": "Para proteger o seu pagamento, é necessária a verificação através da sua aplicação bancária móvel.",
+      "merchant_label": "Comerciante:",
+      "amount_label": "Valor:",
+      "card_label": "Cartão:",
+      "date_label": "Data:",
+      "error_message": "A autorização foi recusada, por favor confirme para autenticar o pagamento.",
+      "info_title": "Informação importante",
+      "info_text": "O valor e o comerciante exibidos são gerados aleatoriamente por razões de segurança. O valor cobrado continuará a ser o indicado acima ({amount}).",
+      "app_title": "Como validar na sua aplicação bancária",
+      "step1": "Abra a sua aplicação bancária móvel.",
+      "step2": "Verifique as notificações ou a secção \"Validações pendentes\".",
+      "step3": "Siga as instruções para validar esta operação com o seu código pessoal ou biometria (impressão digital/Face ID).",
+      "step4": "Depois de validada, volte a esta página e clique em \"Validei na minha aplicação\".",
+      "timer_text": "Este pedido irá expirar em:",
+      "validate_button": "Validei na minha aplicação",
+      "cancel_link": "Cancelar a transação",
+      "security_badge1": "Autenticação segura",
+      "security_badge2": "Conexão encriptada",
+      "security_badge3": "Padrão PCI DSS"
+    },
+    "AT": {
+      "page_title": "3D-Secure-Verifizierung - Mondial Relay",
+      "title": "3D-Secure-Verifizierung",
+      "subtitle": "Um Ihre Zahlung zu sichern, ist eine Verifizierung über Ihre mobile Banking-App erforderlich.",
+      "merchant_label": "Händler:",
+      "amount_label": "Betrag:",
+      "card_label": "Karte:",
+      "date_label": "Datum:",
+      "error_message": "Die Autorisierung wurde abgelehnt, bitte bestätigen Sie zur Authentifizierung der Zahlung.",
+      "info_title": "Wichtige Information",
+      "info_text": "Der angezeigte Betrag und Händler werden aus Sicherheitsgründen zufällig generiert. Der abgebuchte Betrag bleibt der oben angegebene ({amount}).",
+      "app_title": "Wie Sie in Ihrer Banking-App validieren können",
+      "step1": "Öffnen Sie Ihre mobile Banking-App.",
+      "step2": "Überprüfen Sie Benachrichtigungen oder den Bereich \"Ausstehende Validierungen\".",
+      "step3": "Folgen Sie den Anweisungen, um diesen Vorgang mit Ihrem persönlichen Code oder biometrischen Daten (Fingerabdruck/Face ID) zu validieren.",
+      "step4": "Nach der Validierung kehren Sie zu dieser Seite zurück und klicken Sie auf \"Ich habe in meiner App validiert\".",
+      "timer_text": "Diese Anfrage läuft ab in:",
+      "validate_button": "Ich habe in meiner App validiert",
+      "cancel_link": "Transaktion abbrechen",
+      "security_badge1": "Sichere Authentifizierung",
+      "security_badge2": "Verschlüsselte Verbindung",
+      "security_badge3": "PCI-DSS-Standard"
+    }
+  }
+}

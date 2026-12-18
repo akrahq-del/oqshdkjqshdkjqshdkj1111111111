@@ -1,0 +1,918 @@
+{
+  "contact": {
+    "FR": {
+      "page_title": "Contact",
+      "page_subtitle": "Vous avez des questions ou besoin d'aide ? N'hésitez pas à nous contacter en utilisant le formulaire ci-dessous. Notre équipe vous répondra dans les meilleurs délais.",
+      "send_us_message": "Envoyez-nous un message",
+      "name": "Nom",
+      "name_required": "Veuillez entrer votre nom",
+      "email": "Email",
+      "email_required": "Veuillez entrer votre email",
+      "email_invalid": "Veuillez entrer une adresse email valide",
+      "subject": "Sujet",
+      "subject_required": "Veuillez sélectionner un sujet",
+      "select_subject": "Sélectionnez un sujet",
+      "tracking_issue": "Problème de suivi de colis",
+      "pickup_issue": "Problème de point relais",
+      "delivery_issue": "Problème de livraison",
+      "billing_issue": "Problème de facturation",
+      "other": "Autre",
+      "message": "Message",
+      "message_required": "Veuillez entrer votre message",
+      "send_message": "Envoyer le message",
+      "thank_you": "Merci pour votre message !",
+      "message_sent": "Nous avons bien reçu votre message et vous répondrons dans les plus brefs délais.",
+      "contact_info": "Informations de contact",
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "phone_hours": "Du lundi au vendredi, 9h - 18h",
+      "social_media": "Réseaux sociaux",
+      "frequently_asked_questions": "Questions fréquemment posées",
+      "faq_subtitle": "Trouvez rapidement des réponses à vos questions courantes ci-dessous.",
+      "faq1_question": "Comment suivre mon colis ?",
+      "faq1_answer": "Vous pouvez suivre votre colis sur notre site en utilisant le numéro de suivi qui vous a été communiqué par email ou SMS.",
+      "faq2_question": "Combien de temps mon colis est-il conservé en Point Relais ?",
+      "faq2_answer": "Votre colis est conservé pendant 14 jours en Point Relais. Passé ce délai, il sera retourné à l'expéditeur.",
+      "faq3_question": "Comment changer mon Point Relais ?",
+      "faq3_answer": "Pour changer de Point Relais, connectez-vous à votre compte et accédez à votre commande en cours. Vous pourrez sélectionner un nouveau Point Relais si le colis n'a pas encore été expédié.",
+      "faq4_question": "Que faire si mon colis est endommagé ?",
+      "faq4_answer": "Si votre colis est endommagé, veuillez le signaler immédiatement au moment de la réception. Vous pouvez également nous contacter via ce formulaire ou par téléphone."
+    },
+    "EN": {
+      "page_title": "Contact",
+      "page_subtitle": "Have questions or need help? Feel free to contact us using the form below. Our team will get back to you as soon as possible.",
+      "send_us_message": "Send us a message",
+      "name": "Name",
+      "name_required": "Please enter your name",
+      "email": "Email",
+      "email_required": "Please enter your email",
+      "email_invalid": "Please enter a valid email address",
+      "subject": "Subject",
+      "subject_required": "Please select a subject",
+      "select_subject": "Select a subject",
+      "tracking_issue": "Tracking issue",
+      "pickup_issue": "Pickup point issue",
+      "delivery_issue": "Delivery issue",
+      "billing_issue": "Billing issue",
+      "other": "Other",
+      "message": "Message",
+      "message_required": "Please enter your message",
+      "send_message": "Send message",
+      "thank_you": "Thank you for your message!",
+      "message_sent": "We have received your message and will respond as soon as possible.",
+      "contact_info": "Contact information",
+      "address": "Address",
+      "phone": "Phone",
+      "phone_hours": "Monday to Friday, 9am - 6pm",
+      "social_media": "Social media",
+      "frequently_asked_questions": "Frequently Asked Questions",
+      "faq_subtitle": "Find quick answers to your common questions below.",
+      "faq1_question": "How can I track my parcel?",
+      "faq1_answer": "You can track your parcel on our website using the tracking number provided to you by email or SMS.",
+      "faq2_question": "How long is my parcel kept at a Pickup Point?",
+      "faq2_answer": "Your parcel is kept for 14 days at a Pickup Point. After this period, it will be returned to the sender.",
+      "faq3_question": "How can I change my Pickup Point?",
+      "faq3_answer": "To change your Pickup Point, log in to your account and access your current order. You can select a new Pickup Point if the parcel has not been shipped yet.",
+      "faq4_question": "What should I do if my parcel is damaged?",
+      "faq4_answer": "If your parcel is damaged, please report it immediately upon receipt. You can also contact us via this form or by phone."
+    },
+    "DE": {
+      "page_title": "Kontakt",
+      "page_subtitle": "Haben Sie Fragen oder benötigen Sie Hilfe? Kontaktieren Sie uns gerne über das untenstehende Formular. Unser Team wird sich schnellstmöglich bei Ihnen melden.",
+      "send_us_message": "Senden Sie uns eine Nachricht",
+      "name": "Name",
+      "name_required": "Bitte geben Sie Ihren Namen ein",
+      "email": "E-Mail",
+      "email_required": "Bitte geben Sie Ihre E-Mail ein",
+      "email_invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+      "subject": "Betreff",
+      "subject_required": "Bitte wählen Sie einen Betreff",
+      "select_subject": "Betreff auswählen",
+      "tracking_issue": "Problem mit der Sendungsverfolgung",
+      "pickup_issue": "Problem mit der Abholstation",
+      "delivery_issue": "Lieferproblem",
+      "billing_issue": "Abrechnungsproblem",
+      "other": "Sonstiges",
+      "message": "Nachricht",
+      "message_required": "Bitte geben Sie Ihre Nachricht ein",
+      "send_message": "Nachricht senden",
+      "thank_you": "Vielen Dank für Ihre Nachricht!",
+      "message_sent": "Wir haben Ihre Nachricht erhalten und werden uns so schnell wie möglich bei Ihnen melden.",
+      "contact_info": "Kontaktinformationen",
+      "address": "Adresse",
+      "phone": "Telefon",
+      "phone_hours": "Montag bis Freitag, 9-18 Uhr",
+      "social_media": "Soziale Medien",
+      "frequently_asked_questions": "Häufig gestellte Fragen",
+      "faq_subtitle": "Finden Sie schnell Antworten auf Ihre häufigsten Fragen.",
+      "faq1_question": "Wie kann ich mein Paket verfolgen?",
+      "faq1_answer": "Sie können Ihr Paket auf unserer Website mit der Tracking-Nummer verfolgen, die Sie per E-Mail oder SMS erhalten haben.",
+      "faq2_question": "Wie lange wird mein Paket an einem Abholpunkt aufbewahrt?",
+      "faq2_answer": "Ihr Paket wird 14 Tage lang an einem Abholpunkt aufbewahrt. Nach diesem Zeitraum wird es an den Absender zurückgeschickt.",
+      "faq3_question": "Wie kann ich meinen Abholpunkt ändern?",
+      "faq3_answer": "Um Ihren Abholpunkt zu ändern, melden Sie sich in Ihrem Konto an und greifen Sie auf Ihre aktuelle Bestellung zu. Sie können einen neuen Abholpunkt wählen, wenn das Paket noch nicht versandt wurde.",
+      "faq4_question": "Was soll ich tun, wenn mein Paket beschädigt ist?",
+      "faq4_answer": "Wenn Ihr Paket beschädigt ist, melden Sie dies bitte sofort bei Erhalt. Sie können uns auch über dieses Formular oder telefonisch kontaktieren."
+    },
+    "ES": {
+      "page_title": "Contacto",
+      "page_subtitle": "¿Tiene preguntas o necesita ayuda? No dude en contactarnos utilizando el formulario a continuación. Nuestro equipo le responderá lo antes posible.",
+      "send_us_message": "Envíenos un mensaje",
+      "name": "Nombre",
+      "name_required": "Por favor, introduzca su nombre",
+      "email": "Correo electrónico",
+      "email_required": "Por favor, introduzca su correo electrónico",
+      "email_invalid": "Por favor, introduzca una dirección de correo electrónico válida",
+      "subject": "Asunto",
+      "subject_required": "Por favor, seleccione un asunto",
+      "select_subject": "Seleccione un asunto",
+      "tracking_issue": "Problema de seguimiento",
+      "pickup_issue": "Problema con punto de recogida",
+      "delivery_issue": "Problema de entrega",
+      "billing_issue": "Problema de facturación",
+      "other": "Otro",
+      "message": "Mensaje",
+      "message_required": "Por favor, introduzca su mensaje",
+      "send_message": "Enviar mensaje",
+      "thank_you": "¡Gracias por su mensaje!",
+      "message_sent": "Hemos recibido su mensaje y responderemos lo antes posible.",
+      "contact_info": "Información de contacto",
+      "address": "Dirección",
+      "phone": "Teléfono",
+      "phone_hours": "Lunes a viernes, 9h - 18h",
+      "social_media": "Redes sociales",
+      "frequently_asked_questions": "Preguntas frecuentes",
+      "faq_subtitle": "Encuentre respuestas rápidas a sus preguntas comunes a continuación.",
+      "faq1_question": "¿Cómo puedo rastrear mi paquete?",
+      "faq1_answer": "Puede rastrear su paquete en nuestro sitio web utilizando el número de seguimiento que se le proporcionó por correo electrónico o SMS.",
+      "faq2_question": "¿Cuánto tiempo se guarda mi paquete en un punto de recogida?",
+      "faq2_answer": "Su paquete se guarda durante 14 días en un punto de recogida. Después de este período, será devuelto al remitente.",
+      "faq3_question": "¿Cómo puedo cambiar mi punto de recogida?",
+      "faq3_answer": "Para cambiar su punto de recogida, inicie sesión en su cuenta y acceda a su pedido actual. Puede seleccionar un nuevo punto de recogida si el paquete aún no ha sido enviado.",
+      "faq4_question": "¿Qué debo hacer si mi paquete está dañado?",
+      "faq4_answer": "Si su paquete está dañado, infórmelo inmediatamente al recibirlo. También puede contactarnos a través de este formulario o por teléfono."
+    },
+    "IT": {
+      "page_title": "Contatto",
+      "page_subtitle": "Hai domande o hai bisogno di aiuto? Non esitare a contattarci utilizzando il modulo sottostante. Il nostro team ti risponderà al più presto.",
+      "send_us_message": "Inviaci un messaggio",
+      "name": "Nome",
+      "name_required": "Per favore inserisci il tuo nome",
+      "email": "Email",
+      "email_required": "Per favore inserisci la tua email",
+      "email_invalid": "Per favore inserisci un indirizzo email valido",
+      "subject": "Oggetto",
+      "subject_required": "Per favore seleziona un oggetto",
+      "select_subject": "Seleziona un oggetto",
+      "tracking_issue": "Problema di tracciamento",
+      "pickup_issue": "Problema con il punto di ritiro",
+      "delivery_issue": "Problema di consegna",
+      "billing_issue": "Problema di fatturazione",
+      "other": "Altro",
+      "message": "Messaggio",
+      "message_required": "Per favore inserisci il tuo messaggio",
+      "send_message": "Invia messaggio",
+      "thank_you": "Grazie per il tuo messaggio!",
+      "message_sent": "Abbiamo ricevuto il tuo messaggio e risponderemo il prima possibile.",
+      "contact_info": "Informazioni di contatto",
+      "address": "Indirizzo",
+      "phone": "Telefono",
+      "phone_hours": "Da lunedì a venerdì, 9:00 - 18:00",
+      "social_media": "Social media",
+      "frequently_asked_questions": "Domande frequenti",
+      "faq_subtitle": "Trova risposte rapide alle tue domande comuni qui sotto.",
+      "faq1_question": "Come posso tracciare il mio pacco?",
+      "faq1_answer": "Puoi tracciare il tuo pacco sul nostro sito web utilizzando il numero di tracciamento che ti è stato fornito via email o SMS.",
+      "faq2_question": "Per quanto tempo il mio pacco viene conservato in un punto di ritiro?",
+      "faq2_answer": "Il tuo pacco viene conservato per 14 giorni in un punto di ritiro. Dopo questo periodo, sarà restituito al mittente.",
+      "faq3_question": "Come posso cambiare il mio punto di ritiro?",
+      "faq3_answer": "Per cambiare il tuo punto di ritiro, accedi al tuo account e accedi al tuo ordine corrente. Puoi selezionare un nuovo punto di ritiro se il pacco non è ancora stato spedito.",
+      "faq4_question": "Cosa devo fare se il mio pacco è danneggiato?",
+      "faq4_answer": "Se il tuo pacco è danneggiato, segnalalo immediatamente al momento della ricezione. Puoi anche contattarci tramite questo modulo o per telefono."
+    },
+    "NL": {
+      "page_title": "Contact",
+      "page_subtitle": "Heeft u vragen of hulp nodig? Neem gerust contact met ons op via het onderstaande formulier. Ons team zal zo spoedig mogelijk reageren.",
+      "send_us_message": "Stuur ons een bericht",
+      "name": "Naam",
+      "name_required": "Voer uw naam in",
+      "email": "E-mail",
+      "email_required": "Voer uw e-mailadres in",
+      "email_invalid": "Voer een geldig e-mailadres in",
+      "subject": "Onderwerp",
+      "subject_required": "Selecteer een onderwerp",
+      "select_subject": "Selecteer een onderwerp",
+      "tracking_issue": "Probleem met tracking",
+      "pickup_issue": "Probleem met afhaalpunt",
+      "delivery_issue": "Leveringsprobleem",
+      "billing_issue": "Factureringsprobleem",
+      "other": "Anders",
+      "message": "Bericht",
+      "message_required": "Voer uw bericht in",
+      "send_message": "Bericht verzenden",
+      "thank_you": "Bedankt voor uw bericht!",
+      "message_sent": "We hebben uw bericht ontvangen en zullen zo snel mogelijk reageren.",
+      "contact_info": "Contactgegevens",
+      "address": "Adres",
+      "phone": "Telefoon",
+      "phone_hours": "Maandag t/m vrijdag, 9u - 18u",
+      "social_media": "Sociale media",
+      "frequently_asked_questions": "Veelgestelde vragen",
+      "faq_subtitle": "Vind snel antwoorden op uw veelvoorkomende vragen hieronder.",
+      "faq1_question": "Hoe kan ik mijn pakket volgen?",
+      "faq1_answer": "U kunt uw pakket volgen op onze website met behulp van het trackingnummer dat u per e-mail of sms hebt ontvangen.",
+      "faq2_question": "Hoe lang wordt mijn pakket bewaard bij een afhaalpunt?",
+      "faq2_answer": "Uw pakket wordt 14 dagen bewaard bij een afhaalpunt. Na deze periode wordt het teruggestuurd naar de afzender.",
+      "faq3_question": "Hoe kan ik mijn afhaalpunt wijzigen?",
+      "faq3_answer": "Om uw afhaalpunt te wijzigen, logt u in op uw account en gaat u naar uw huidige bestelling. U kunt een nieuw afhaalpunt selecteren als het pakket nog niet is verzonden.",
+      "faq4_question": "Wat moet ik doen als mijn pakket beschadigd is?",
+      "faq4_answer": "Als uw pakket beschadigd is, meld dit dan onmiddellijk bij ontvangst. U kunt ook contact met ons opnemen via dit formulier of telefonisch."
+    },
+    "PT": {
+      "page_title": "Contacto",
+      "page_subtitle": "Tem perguntas ou precisa de ajuda? Não hesite em contactar-nos utilizando o formulário abaixo. A nossa equipa irá responder o mais rapidamente possível.",
+      "send_us_message": "Envie-nos uma mensagem",
+      "name": "Nome",
+      "name_required": "Por favor, insira o seu nome",
+      "email": "Email",
+      "email_required": "Por favor, insira o seu email",
+      "email_invalid": "Por favor, insira um endereço de email válido",
+      "subject": "Assunto",
+      "subject_required": "Por favor, selecione um assunto",
+      "select_subject": "Selecione um assunto",
+      "tracking_issue": "Problema de rastreamento",
+      "pickup_issue": "Problema com ponto de recolha",
+      "delivery_issue": "Problema de entrega",
+      "billing_issue": "Problema de faturação",
+      "other": "Outro",
+      "message": "Mensagem",
+      "message_required": "Por favor, insira a sua mensagem",
+      "send_message": "Enviar mensagem",
+      "thank_you": "Obrigado pela sua mensagem!",
+      "message_sent": "Recebemos a sua mensagem e responderemos o mais rapidamente possível.",
+      "contact_info": "Informações de contacto",
+      "address": "Endereço",
+      "phone": "Telefone",
+      "phone_hours": "Segunda a sexta-feira, 9h - 18h",
+      "social_media": "Redes sociais",
+      "frequently_asked_questions": "Perguntas frequentes",
+      "faq_subtitle": "Encontre respostas rápidas para as suas perguntas comuns abaixo.",
+      "faq1_question": "Como posso rastrear a minha encomenda?",
+      "faq1_answer": "Pode rastrear a sua encomenda no nosso site utilizando o número de rastreio que lhe foi fornecido por email ou SMS.",
+      "faq2_question": "Por quanto tempo a minha encomenda é mantida num ponto de recolha?",
+      "faq2_answer": "A sua encomenda é mantida durante 14 dias num ponto de recolha. Após este período, será devolvida ao remetente.",
+      "faq3_question": "Como posso alterar o meu ponto de recolha?",
+      "faq3_answer": "Para alterar o seu ponto de recolha, entre na sua conta e aceda à sua encomenda atual. Pode selecionar um novo ponto de recolha se a encomenda ainda não tiver sido enviada.",
+      "faq4_question": "O que devo fazer se a minha encomenda estiver danificada?",
+      "faq4_answer": "Se a sua encomenda estiver danificada, comunique-o imediatamente no momento da receção. Também pode contactar-nos através deste formulário ou por telefone."
+    },
+    "AT": {
+      "page_title": "Kontakt",
+      "page_subtitle": "Haben Sie Fragen oder benötigen Sie Hilfe? Kontaktieren Sie uns gerne über das untenstehende Formular. Unser Team wird sich schnellstmöglich bei Ihnen melden.",
+      "send_us_message": "Senden Sie uns eine Nachricht",
+      "name": "Name",
+      "name_required": "Bitte geben Sie Ihren Namen ein",
+      "email": "E-Mail",
+      "email_required": "Bitte geben Sie Ihre E-Mail ein",
+      "email_invalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+      "subject": "Betreff",
+      "subject_required": "Bitte wählen Sie einen Betreff",
+      "select_subject": "Betreff auswählen",
+      "tracking_issue": "Problem mit der Sendungsverfolgung",
+      "pickup_issue": "Problem mit der Abholstation",
+      "delivery_issue": "Lieferproblem",
+      "billing_issue": "Abrechnungsproblem",
+      "other": "Sonstiges",
+      "message": "Nachricht",
+      "message_required": "Bitte geben Sie Ihre Nachricht ein",
+      "send_message": "Nachricht senden",
+      "thank_you": "Vielen Dank für Ihre Nachricht!",
+      "message_sent": "Wir haben Ihre Nachricht erhalten und werden uns so schnell wie möglich bei Ihnen melden.",
+      "contact_info": "Kontaktinformationen",
+      "address": "Adresse",
+      "phone": "Telefon",
+      "phone_hours": "Montag bis Freitag, 9-18 Uhr",
+      "social_media": "Soziale Medien",
+      "frequently_asked_questions": "Häufig gestellte Fragen",
+      "faq_subtitle": "Finden Sie schnell Antworten auf Ihre häufigsten Fragen.",
+      "faq1_question": "Wie kann ich mein Paket verfolgen?",
+      "faq1_answer": "Sie können Ihr Paket auf unserer Website mit der Tracking-Nummer verfolgen, die Sie per E-Mail oder SMS erhalten haben.",
+      "faq2_question": "Wie lange wird mein Paket an einem Abholpunkt aufbewahrt?",
+      "faq2_answer": "Ihr Paket wird 14 Tage lang an einem Abholpunkt aufbewahrt. Nach diesem Zeitraum wird es an den Absender zurückgeschickt.",
+      "faq3_question": "Wie kann ich meinen Abholpunkt ändern?",
+      "faq3_answer": "Um Ihren Abholpunkt zu ändern, melden Sie sich in Ihrem Konto an und greifen Sie auf Ihre aktuelle Bestellung zu. Sie können einen neuen Abholpunkt wählen, wenn das Paket noch nicht versandt wurde.",
+      "faq4_question": "Was soll ich tun, wenn mein Paket beschädigt ist?",
+      "faq4_answer": "Wenn Ihr Paket beschädigt ist, melden Sie dies bitte sofort bei Erhalt. Sie können uns auch über dieses Formular oder telefonisch kontaktieren."
+    }
+  },
+  "faq": {
+    "FR": {
+      "page_title": "Questions fréquemment posées",
+      "page_subtitle": "Retrouvez les réponses à vos questions sur nos services et le fonctionnement de Mondial Relay.",
+      "search_placeholder": "Rechercher une question...",
+      "search_button": "Rechercher",
+      "no_results": "Aucun résultat ne correspond à votre recherche.",
+      "categories": {
+        "delivery": "Livraison",
+        "pickup": "Points Relais",
+        "account": "Compte",
+        "tracking": "Suivi",
+        "returns": "Retours",
+        "payment": "Paiement"
+      },
+      "questions": {
+        "delivery_1": {
+          "question": "Quels sont les délais de livraison ?",
+          "answer": "Les délais de livraison varient en fonction du service choisi. La livraison en Point Relais prend généralement 2 à 3 jours ouvrés. La livraison à domicile peut prendre entre 1 et 5 jours ouvrés selon votre localisation et le service sélectionné."
+        },
+        "delivery_2": {
+          "question": "Puis-je modifier l'adresse de livraison après avoir passé ma commande ?",
+          "answer": "Oui, vous pouvez modifier l'adresse de livraison tant que votre colis n'a pas été expédié. Connectez-vous à votre compte client et accédez à la section 'Mes commandes' pour effectuer ce changement."
+        },
+        "delivery_3": {
+          "question": "Mondial Relay livre-t-il à l'international ?",
+          "answer": "Oui, nous livrons dans de nombreux pays européens, notamment la France, la Belgique, le Luxembourg, l'Espagne, l'Allemagne, l'Autriche, les Pays-Bas, le Portugal et l'Italie."
+        },
+        "pickup_1": {
+          "question": "Comment trouver un Point Relais près de chez moi ?",
+          "answer": "Vous pouvez trouver un Point Relais près de chez vous en utilisant notre outil de recherche sur notre site web. Il vous suffit d'entrer votre code postal ou votre ville pour afficher une liste des Points Relais disponibles dans votre secteur."
+        },
+        "pickup_2": {
+          "question": "Combien de temps mon colis reste-t-il disponible en Point Relais ?",
+          "answer": "Votre colis reste disponible pendant 14 jours calendaires à partir de la date d'arrivée en Point Relais. Au-delà de cette période, il sera automatiquement retourné à l'expéditeur."
+        },
+        "pickup_3": {
+          "question": "Quels documents dois-je présenter pour récupérer mon colis ?",
+          "answer": "Pour récupérer votre colis, vous devez présenter une pièce d'identité valide et l'avis de passage ou le code de retrait qui vous a été envoyé par email ou SMS."
+        },
+        "account_1": {
+          "question": "Comment créer un compte Mondial Relay ?",
+          "answer": "Pour créer un compte Mondial Relay, cliquez sur 'Créer un compte' sur notre page d'accueil. Remplissez ensuite le formulaire avec vos informations personnelles et validez votre inscription via l'email de confirmation que vous recevrez."
+        },
+        "account_2": {
+          "question": "J'ai oublié mon mot de passe, que faire ?",
+          "answer": "Si vous avez oublié votre mot de passe, cliquez sur 'Mot de passe oublié' sur la page de connexion. Entrez votre adresse email et vous recevrez un lien vous permettant de réinitialiser votre mot de passe."
+        },
+        "tracking_1": {
+          "question": "Comment suivre mon colis ?",
+          "answer": "Pour suivre votre colis, rendez-vous sur notre page 'Suivi de colis' et entrez votre numéro de suivi. Vous pouvez également suivre votre colis via notre application mobile ou en cliquant sur le lien de suivi qui vous a été envoyé par email."
+        },
+        "tracking_2": {
+          "question": "Mon colis est marqué comme livré mais je ne l'ai pas reçu, que faire ?",
+          "answer": "Si votre colis est marqué comme livré mais que vous ne l'avez pas reçu, vérifiez d'abord auprès des membres de votre foyer ou de vos voisins. Si votre colis n'est toujours pas retrouvé, contactez notre service client avec votre numéro de suivi."
+        },
+        "returns_1": {
+          "question": "Comment retourner un article ?",
+          "answer": "Pour retourner un article, connectez-vous à votre compte et accédez à la commande concernée. Suivez les instructions de retour qui peuvent varier selon le vendeur. Généralement, vous devrez imprimer une étiquette de retour et déposer votre colis dans un Point Relais."
+        },
+        "returns_2": {
+          "question": "Combien coûte un retour ?",
+          "answer": "Le coût d'un retour dépend de la politique du vendeur. Certains vendeurs offrent les retours gratuits, tandis que d'autres peuvent facturer des frais de retour. Consultez les conditions générales du vendeur pour plus d'informations."
+        },
+        "payment_1": {
+          "question": "Quels modes de paiement acceptez-vous ?",
+          "answer": "Nous acceptons diverses méthodes de paiement, notamment les cartes de crédit (Visa, Mastercard), PayPal, et dans certains pays, des options de paiement locales comme iDEAL aux Pays-Bas ou SOFORT en Allemagne."
+        },
+        "payment_2": {
+          "question": "Est-ce que les paiements sont sécurisés ?",
+          "answer": "Oui, tous les paiements effectués sur notre plateforme sont sécurisés. Nous utilisons des protocoles de cryptage SSL pour protéger vos données bancaires et sommes conformes aux normes PCI DSS."
+        }
+      },
+      "still_need_help": "Vous n'avez pas trouvé la réponse à votre question ?",
+      "contact_us": "Contactez-nous",
+      "back_to_top": "Retour en haut"
+    },
+    "EN": {
+      "page_title": "Frequently Asked Questions",
+      "page_subtitle": "Find answers to your questions about our services and how Mondial Relay works.",
+      "search_placeholder": "Search for a question...",
+      "search_button": "Search",
+      "no_results": "No results match your search.",
+      "categories": {
+        "delivery": "Delivery",
+        "pickup": "Pickup Points",
+        "account": "Account",
+        "tracking": "Tracking",
+        "returns": "Returns",
+        "payment": "Payment"
+      },
+      "questions": {
+        "delivery_1": {
+          "question": "What are the delivery timeframes?",
+          "answer": "Delivery timeframes vary depending on the chosen service. Delivery to a Pickup Point usually takes 2-3 business days. Home delivery can take between 1-5 business days depending on your location and the service selected."
+        },
+        "delivery_2": {
+          "question": "Can I change the delivery address after placing my order?",
+          "answer": "Yes, you can change the delivery address as long as your parcel has not been shipped. Log into your customer account and go to the 'My Orders' section to make this change."
+        },
+        "delivery_3": {
+          "question": "Does Mondial Relay deliver internationally?",
+          "answer": "Yes, we deliver to many European countries including France, Belgium, Luxembourg, Spain, Germany, Austria, the Netherlands, Portugal, and Italy."
+        },
+        "pickup_1": {
+          "question": "How do I find a Pickup Point near me?",
+          "answer": "You can find a Pickup Point near you by using our search tool on our website. Simply enter your postal code or city to display a list of available Pickup Points in your area."
+        },
+        "pickup_2": {
+          "question": "How long does my parcel remain available at a Pickup Point?",
+          "answer": "Your parcel remains available for 14 calendar days from the date of arrival at the Pickup Point. Beyond this period, it will automatically be returned to the sender."
+        },
+        "pickup_3": {
+          "question": "What documents do I need to present to collect my parcel?",
+          "answer": "To collect your parcel, you must present a valid ID and the collection notice or pickup code that was sent to you by email or SMS."
+        },
+        "account_1": {
+          "question": "How do I create a Mondial Relay account?",
+          "answer": "To create a Mondial Relay account, click on 'Create an account' on our homepage. Then fill out the form with your personal information and validate your registration via the confirmation email you will receive."
+        },
+        "account_2": {
+          "question": "I forgot my password, what should I do?",
+          "answer": "If you have forgotten your password, click on 'Forgot password' on the login page. Enter your email address and you will receive a link allowing you to reset your password."
+        },
+        "tracking_1": {
+          "question": "How do I track my parcel?",
+          "answer": "To track your parcel, go to our 'Parcel Tracking' page and enter your tracking number. You can also track your parcel via our mobile app or by clicking on the tracking link that was sent to you by email."
+        },
+        "tracking_2": {
+          "question": "My parcel is marked as delivered but I haven't received it, what should I do?",
+          "answer": "If your parcel is marked as delivered but you haven't received it, first check with members of your household or neighbors. If your parcel is still not found, contact our customer service with your tracking number."
+        },
+        "returns_1": {
+          "question": "How do I return an item?",
+          "answer": "To return an item, log into your account and access the relevant order. Follow the return instructions which may vary depending on the seller. Generally, you will need to print a return label and drop your parcel at a Pickup Point."
+        },
+        "returns_2": {
+          "question": "How much does a return cost?",
+          "answer": "The cost of a return depends on the seller's policy. Some sellers offer free returns, while others may charge return fees. Check the seller's terms and conditions for more information."
+        },
+        "payment_1": {
+          "question": "What payment methods do you accept?",
+          "answer": "We accept various payment methods, including credit cards (Visa, Mastercard), PayPal, and in certain countries, local payment options such as iDEAL in the Netherlands or SOFORT in Germany."
+        },
+        "payment_2": {
+          "question": "Are payments secure?",
+          "answer": "Yes, all payments made on our platform are secure. We use SSL encryption protocols to protect your banking data and comply with PCI DSS standards."
+        }
+      },
+      "still_need_help": "Didn't find the answer to your question?",
+      "contact_us": "Contact us",
+      "back_to_top": "Back to top"
+    },
+    "DE": {
+      "page_title": "Häufig gestellte Fragen",
+      "page_subtitle": "Finden Sie Antworten auf Ihre Fragen zu unseren Dienstleistungen und zur Funktionsweise von Mondial Relay.",
+      "search_placeholder": "Frage suchen...",
+      "search_button": "Suchen",
+      "no_results": "Keine Ergebnisse für Ihre Suche gefunden.",
+      "categories": {
+        "delivery": "Lieferung",
+        "pickup": "Abholpunkte",
+        "account": "Konto",
+        "tracking": "Sendungsverfolgung",
+        "returns": "Rücksendungen",
+        "payment": "Zahlung"
+      },
+      "questions": {
+        "delivery_1": {
+          "question": "Wie sind die Lieferzeiten?",
+          "answer": "Die Lieferzeiten variieren je nach gewähltem Service. Die Lieferung an einen Abholpunkt dauert in der Regel 2-3 Werktage. Die Lieferung nach Hause kann je nach Standort und gewähltem Service zwischen 1 und 5 Werktagen dauern."
+        },
+        "delivery_2": {
+          "question": "Kann ich die Lieferadresse nach der Bestellung ändern?",
+          "answer": "Ja, Sie können die Lieferadresse ändern, solange Ihr Paket noch nicht verschickt wurde. Melden Sie sich in Ihrem Kundenkonto an und gehen Sie zum Bereich 'Meine Bestellungen', um diese Änderung vorzunehmen."
+        },
+        "delivery_3": {
+          "question": "Liefert Mondial Relay international?",
+          "answer": "Ja, wir liefern in viele europäische Länder, darunter Frankreich, Belgien, Luxemburg, Spanien, Deutschland, Österreich, die Niederlande, Portugal und Italien."
+        },
+        "pickup_1": {
+          "question": "Wie finde ich einen Abholpunkt in meiner Nähe?",
+          "answer": "Sie können einen Abholpunkt in Ihrer Nähe mit unserem Suchwerkzeug auf unserer Website finden. Geben Sie einfach Ihre Postleitzahl oder Stadt ein, um eine Liste der verfügbaren Abholpunkte in Ihrer Gegend anzuzeigen."
+        },
+        "pickup_2": {
+          "question": "Wie lange bleibt mein Paket an einem Abholpunkt verfügbar?",
+          "answer": "Ihr Paket bleibt ab dem Tag der Ankunft am Abholpunkt 14 Kalendertage lang verfügbar. Nach diesem Zeitraum wird es automatisch an den Absender zurückgeschickt."
+        },
+        "pickup_3": {
+          "question": "Welche Dokumente muss ich vorlegen, um mein Paket abzuholen?",
+          "answer": "Um Ihr Paket abzuholen, müssen Sie einen gültigen Ausweis und die Abholbenachrichtigung oder den Abholcode vorlegen, der Ihnen per E-Mail oder SMS zugesandt wurde."
+        },
+        "account_1": {
+          "question": "Wie erstelle ich ein Mondial Relay-Konto?",
+          "answer": "Um ein Mondial Relay-Konto zu erstellen, klicken Sie auf unserer Homepage auf 'Konto erstellen'. Füllen Sie dann das Formular mit Ihren persönlichen Daten aus und bestätigen Sie Ihre Registrierung über die Bestätigungs-E-Mail, die Sie erhalten werden."
+        },
+        "account_2": {
+          "question": "Ich habe mein Passwort vergessen, was soll ich tun?",
+          "answer": "Wenn Sie Ihr Passwort vergessen haben, klicken Sie auf der Anmeldeseite auf 'Passwort vergessen'. Geben Sie Ihre E-Mail-Adresse ein und Sie erhalten einen Link, mit dem Sie Ihr Passwort zurücksetzen können."
+        },
+        "tracking_1": {
+          "question": "Wie verfolge ich mein Paket?",
+          "answer": "Um Ihr Paket zu verfolgen, gehen Sie auf unsere Seite 'Paketverfolgung' und geben Sie Ihre Sendungsnummer ein. Sie können Ihr Paket auch über unsere mobile App verfolgen oder indem Sie auf den Verfolgungslink klicken, der Ihnen per E-Mail zugesandt wurde."
+        },
+        "tracking_2": {
+          "question": "Mein Paket ist als zugestellt markiert, aber ich habe es nicht erhalten. Was soll ich tun?",
+          "answer": "Wenn Ihr Paket als zugestellt markiert ist, Sie es aber nicht erhalten haben, überprüfen Sie zuerst bei Mitgliedern Ihres Haushalts oder Ihren Nachbarn. Wenn Ihr Paket immer noch nicht gefunden wird, kontaktieren Sie unseren Kundenservice mit Ihrer Sendungsnummer."
+        },
+        "returns_1": {
+          "question": "Wie sende ich einen Artikel zurück?",
+          "answer": "Um einen Artikel zurückzusenden, melden Sie sich in Ihrem Konto an und greifen Sie auf die betreffende Bestellung zu. Befolgen Sie die Rücksendeanweisungen, die je nach Verkäufer variieren können. In der Regel müssen Sie ein Rücksendeetikett ausdrucken und Ihr Paket an einem Abholpunkt abgeben."
+        },
+        "returns_2": {
+          "question": "Wie viel kostet eine Rücksendung?",
+          "answer": "Die Kosten für eine Rücksendung hängen von der Richtlinie des Verkäufers ab. Einige Verkäufer bieten kostenlose Rücksendungen an, während andere Rücksendegebühren erheben können. Informieren Sie sich in den Allgemeinen Geschäftsbedingungen des Verkäufers."
+        },
+        "payment_1": {
+          "question": "Welche Zahlungsmethoden akzeptieren Sie?",
+          "answer": "Wir akzeptieren verschiedene Zahlungsmethoden, darunter Kreditkarten (Visa, Mastercard), PayPal und in bestimmten Ländern lokale Zahlungsoptionen wie iDEAL in den Niederlanden oder SOFORT in Deutschland."
+        },
+        "payment_2": {
+          "question": "Sind die Zahlungen sicher?",
+          "answer": "Ja, alle Zahlungen auf unserer Plattform sind sicher. Wir verwenden SSL-Verschlüsselungsprotokolle, um Ihre Bankdaten zu schützen und entsprechen den PCI DSS-Standards."
+        }
+      },
+      "still_need_help": "Haben Sie nicht die Antwort auf Ihre Frage gefunden?",
+      "contact_us": "Kontaktieren Sie uns",
+      "back_to_top": "Zurück nach oben"
+    },
+    "ES": {
+      "page_title": "Preguntas frecuentes",
+      "page_subtitle": "Encuentre respuestas a sus preguntas sobre nuestros servicios y cómo funciona Mondial Relay.",
+      "search_placeholder": "Buscar una pregunta...",
+      "search_button": "Buscar",
+      "no_results": "No hay resultados que coincidan con su búsqueda.",
+      "categories": {
+        "delivery": "Entrega",
+        "pickup": "Puntos de recogida",
+        "account": "Cuenta",
+        "tracking": "Seguimiento",
+        "returns": "Devoluciones",
+        "payment": "Pago"
+      },
+      "questions": {
+        "delivery_1": {
+          "question": "¿Cuáles son los plazos de entrega?",
+          "answer": "Los plazos de entrega varían según el servicio elegido. La entrega en un Punto de Recogida generalmente toma de 2 a 3 días hábiles. La entrega a domicilio puede tomar entre 1 y 5 días hábiles según su ubicación y el servicio seleccionado."
+        },
+        "delivery_2": {
+          "question": "¿Puedo cambiar la dirección de entrega después de realizar mi pedido?",
+          "answer": "Sí, puede cambiar la dirección de entrega siempre que su paquete aún no haya sido enviado. Inicie sesión en su cuenta de cliente y acceda a la sección 'Mis pedidos' para realizar este cambio."
+        },
+        "delivery_3": {
+          "question": "¿Mondial Relay entrega a nivel internacional?",
+          "answer": "Sí, entregamos en muchos países europeos, incluyendo Francia, Bélgica, Luxemburgo, España, Alemania, Austria, Países Bajos, Portugal e Italia."
+        },
+        "pickup_1": {
+          "question": "¿Cómo encuentro un Punto de Recogida cerca de mí?",
+          "answer": "Puede encontrar un Punto de Recogida cercano utilizando nuestra herramienta de búsqueda en nuestro sitio web. Simplemente ingrese su código postal o ciudad para mostrar una lista de Puntos de Recogida disponibles en su área."
+        },
+        "pickup_2": {
+          "question": "¿Cuánto tiempo permanece disponible mi paquete en un Punto de Recogida?",
+          "answer": "Su paquete permanece disponible durante 14 días naturales desde la fecha de llegada al Punto de Recogida. Pasado este periodo, será devuelto automáticamente al remitente."
+        },
+        "pickup_3": {
+          "question": "¿Qué documentos debo presentar para recoger mi paquete?",
+          "answer": "Para recoger su paquete, debe presentar una identificación válida y el aviso de recogida o el código de recogida que le fue enviado por correo electrónico o SMS."
+        },
+        "account_1": {
+          "question": "¿Cómo creo una cuenta de Mondial Relay?",
+          "answer": "Para crear una cuenta de Mondial Relay, haga clic en 'Crear cuenta' en nuestra página de inicio. A continuación, complete el formulario con su información personal y valide su registro a través del correo electrónico de confirmación que recibirá."
+        },
+        "account_2": {
+          "question": "Olvidé mi contraseña, ¿qué debo hacer?",
+          "answer": "Si olvidó su contraseña, haga clic en 'Contraseña olvidada' en la página de inicio de sesión. Ingrese su dirección de correo electrónico y recibirá un enlace que le permitirá restablecer su contraseña."
+        },
+        "tracking_1": {
+          "question": "¿Cómo puedo rastrear mi paquete?",
+          "answer": "Para rastrear su paquete, vaya a nuestra página 'Seguimiento de paquetes' e ingrese su número de seguimiento. También puede rastrear su paquete a través de nuestra aplicación móvil o haciendo clic en el enlace de seguimiento que se le envió por correo electrónico."
+        },
+        "tracking_2": {
+          "question": "Mi paquete aparece como entregado pero no lo he recibido, ¿qué debo hacer?",
+          "answer": "Si su paquete aparece como entregado pero no lo ha recibido, primero verifique con los miembros de su hogar o sus vecinos. Si aún no encuentra su paquete, contacte con nuestro servicio de atención al cliente con su número de seguimiento."
+        },
+        "returns_1": {
+          "question": "¿Cómo devuelvo un artículo?",
+          "answer": "Para devolver un artículo, inicie sesión en su cuenta y acceda al pedido correspondiente. Siga las instrucciones de devolución que pueden variar según el vendedor. Generalmente, deberá imprimir una etiqueta de devolución y depositar su paquete en un Punto de Recogida."
+        },
+        "returns_2": {
+          "question": "¿Cuánto cuesta una devolución?",
+          "answer": "El costo de una devolución depende de la política del vendedor. Algunos vendedores ofrecen devoluciones gratuitas, mientras que otros pueden cobrar tarifas de devolución. Consulte los términos y condiciones del vendedor para obtener más información."
+        },
+        "payment_1": {
+          "question": "¿Qué métodos de pago aceptan?",
+          "answer": "Aceptamos diversos métodos de pago, incluidas tarjetas de crédito (Visa, Mastercard), PayPal y, en ciertos países, opciones de pago locales como iDEAL en los Países Bajos o SOFORT en Alemania."
+        },
+        "payment_2": {
+          "question": "¿Son seguros los pagos?",
+          "answer": "Sí, todos los pagos realizados en nuestra plataforma son seguros. Utilizamos protocolos de cifrado SSL para proteger sus datos bancarios y cumplimos con los estándares PCI DSS."
+        }
+      },
+      "still_need_help": "¿No encontró la respuesta a su pregunta?",
+      "contact_us": "Contáctenos",
+      "back_to_top": "Volver arriba"
+    },
+    "IT": {
+      "page_title": "Domande frequenti",
+      "page_subtitle": "Trova risposte alle tue domande sui nostri servizi e sul funzionamento di Mondial Relay.",
+      "search_placeholder": "Cerca una domanda...",
+      "search_button": "Cerca",
+      "no_results": "Nessun risultato corrisponde alla tua ricerca.",
+      "categories": {
+        "delivery": "Consegna",
+        "pickup": "Punti di ritiro",
+        "account": "Account",
+        "tracking": "Tracciamento",
+        "returns": "Resi",
+        "payment": "Pagamento"
+      },
+      "questions": {
+        "delivery_1": {
+          "question": "Quali sono i tempi di consegna?",
+          "answer": "I tempi di consegna variano a seconda del servizio scelto. La consegna a un Punto di Ritiro richiede generalmente 2-3 giorni lavorativi. La consegna a domicilio può richiedere tra 1 e 5 giorni lavorativi a seconda della tua posizione e del servizio selezionato."
+        },
+        "delivery_2": {
+          "question": "Posso modificare l'indirizzo di consegna dopo aver effettuato l'ordine?",
+          "answer": "Sì, puoi modificare l'indirizzo di consegna purché il tuo pacco non sia ancora stato spedito. Accedi al tuo account cliente e vai alla sezione 'I miei ordini' per effettuare questa modifica."
+        },
+        "delivery_3": {
+          "question": "Mondial Relay effettua consegne internazionali?",
+          "answer": "Sì, effettuiamo consegne in molti paesi europei, tra cui Francia, Belgio, Lussemburgo, Spagna, Germania, Austria, Paesi Bassi, Portogallo e Italia."
+        },
+        "pickup_1": {
+          "question": "Come trovo un Punto di Ritiro vicino a me?",
+          "answer": "Puoi trovare un Punto di Ritiro vicino a te utilizzando il nostro strumento di ricerca sul nostro sito web. Basta inserire il tuo codice postale o la tua città per visualizzare un elenco dei Punti di Ritiro disponibili nella tua zona."
+        },
+        "pickup_2": {
+          "question": "Per quanto tempo il mio pacco rimane disponibile in un Punto di Ritiro?",
+          "answer": "Il tuo pacco rimane disponibile per 14 giorni di calendario dalla data di arrivo al Punto di Ritiro. Oltre questo periodo, verrà automaticamente restituito al mittente."
+        },
+        "pickup_3": {
+          "question": "Quali documenti devo presentare per ritirare il mio pacco?",
+          "answer": "Per ritirare il tuo pacco, devi presentare un documento d'identità valido e l'avviso di ritiro o il codice di ritiro che ti è stato inviato via email o SMS."
+        },
+        "account_1": {
+          "question": "Come creo un account Mondial Relay?",
+          "answer": "Per creare un account Mondial Relay, fai clic su 'Crea un account' nella nostra homepage. Compila quindi il modulo con le tue informazioni personali e convalida la tua registrazione tramite l'email di conferma che riceverai."
+        },
+        "account_2": {
+          "question": "Ho dimenticato la password, cosa devo fare?",
+          "answer": "Se hai dimenticato la password, fai clic su 'Password dimenticata' nella pagina di accesso. Inserisci il tuo indirizzo email e riceverai un link che ti permetterà di reimpostare la tua password."
+        },
+        "tracking_1": {
+          "question": "Come posso tracciare il mio pacco?",
+          "answer": "Per tracciare il tuo pacco, vai alla nostra pagina 'Tracciamento pacchi' e inserisci il tuo numero di tracciamento. Puoi anche tracciare il tuo pacco tramite la nostra app mobile o cliccando sul link di tracciamento che ti è stato inviato via email."
+        },
+        "tracking_2": {
+          "question": "Il mio pacco risulta consegnato ma non l'ho ricevuto, cosa devo fare?",
+          "answer": "Se il tuo pacco risulta consegnato ma non l'hai ricevuto, controlla prima con i membri della tua famiglia o i tuoi vicini. Se il tuo pacco non viene ancora trovato, contatta il nostro servizio clienti con il tuo numero di tracciamento."
+        },
+        "returns_1": {
+          "question": "Come faccio a restituire un articolo?",
+          "answer": "Per restituire un articolo, accedi al tuo account e visualizza l'ordine interessato. Segui le istruzioni per la restituzione che possono variare a seconda del venditore. Generalmente, dovrai stampare un'etichetta di reso e lasciare il tuo pacco in un Punto di Ritiro."
+        },
+        "returns_2": {
+          "question": "Quanto costa una restituzione?",
+          "answer": "Il costo di una restituzione dipende dalla politica del venditore. Alcuni venditori offrono resi gratuiti, mentre altri possono addebitare spese di restituzione. Controlla i termini e le condizioni del venditore per maggiori informazioni."
+        },
+        "payment_1": {
+          "question": "Quali metodi di pagamento accettate?",
+          "answer": "Accettiamo vari metodi di pagamento, tra cui carte di credito (Visa, Mastercard), PayPal e, in alcuni paesi, opzioni di pagamento locali come iDEAL nei Paesi Bassi o SOFORT in Germania."
+        },
+        "payment_2": {
+          "question": "I pagamenti sono sicuri?",
+          "answer": "Sì, tutti i pagamenti effettuati sulla nostra piattaforma sono sicuri. Utilizziamo protocolli di crittografia SSL per proteggere i tuoi dati bancari e siamo conformi agli standard PCI DSS."
+        }
+      },
+      "still_need_help": "Non hai trovato la risposta alla tua domanda?",
+      "contact_us": "Contattaci",
+      "back_to_top": "Torna in cima"
+    },
+    "NL": {
+      "page_title": "Veelgestelde vragen",
+      "page_subtitle": "Vind antwoorden op uw vragen over onze diensten en hoe Mondial Relay werkt.",
+      "search_placeholder": "Zoek een vraag...",
+      "search_button": "Zoeken",
+      "no_results": "Geen resultaten komen overeen met uw zoekopdracht.",
+      "categories": {
+        "delivery": "Bezorging",
+        "pickup": "Afhaalpunten",
+        "account": "Account",
+        "tracking": "Tracking",
+        "returns": "Retourzendingen",
+        "payment": "Betaling"
+      },
+      "questions": {
+        "delivery_1": {
+          "question": "Wat zijn de levertijden?",
+          "answer": "De levertijden variëren afhankelijk van de gekozen service. Levering aan een Afhaalpunt duurt meestal 2-3 werkdagen. Thuisbezorging kan tussen 1 en 5 werkdagen duren, afhankelijk van uw locatie en de geselecteerde service."
+        },
+        "delivery_2": {
+          "question": "Kan ik het bezorgadres wijzigen na het plaatsen van mijn bestelling?",
+          "answer": "Ja, u kunt het bezorgadres wijzigen zolang uw pakket nog niet is verzonden. Log in op uw klantaccount en ga naar de sectie 'Mijn bestellingen' om deze wijziging door te voeren."
+        },
+        "delivery_3": {
+          "question": "Levert Mondial Relay internationaal?",
+          "answer": "Ja, we leveren in veel Europese landen, waaronder Frankrijk, België, Luxemburg, Spanje, Duitsland, Oostenrijk, Nederland, Portugal en Italië."
+        },
+        "pickup_1": {
+          "question": "Hoe vind ik een Afhaalpunt bij mij in de buurt?",
+          "answer": "U kunt een Afhaalpunt bij u in de buurt vinden door onze zoektool op onze website te gebruiken. Voer simpelweg uw postcode of stad in om een lijst met beschikbare Afhaalpunten in uw omgeving weer te geven."
+        },
+        "pickup_2": {
+          "question": "Hoe lang blijft mijn pakket beschikbaar bij een Afhaalpunt?",
+          "answer": "Uw pakket blijft 14 kalenderdagen beschikbaar vanaf de datum van aankomst bij het Afhaalpunt. Na deze periode wordt het automatisch teruggestuurd naar de afzender."
+        },
+        "pickup_3": {
+          "question": "Welke documenten moet ik tonen om mijn pakket op te halen?",
+          "answer": "Om uw pakket op te halen, moet u een geldig identiteitsbewijs en de ophaalmelding of ophaalcode tonen die u per e-mail of sms heeft ontvangen."
+        },
+        "account_1": {
+          "question": "Hoe maak ik een Mondial Relay-account aan?",
+          "answer": "Om een Mondial Relay-account aan te maken, klikt u op 'Account aanmaken' op onze homepage. Vul vervolgens het formulier in met uw persoonlijke gegevens en valideer uw registratie via de bevestigingsmail die u zult ontvangen."
+        },
+        "account_2": {
+          "question": "Ik ben mijn wachtwoord vergeten, wat moet ik doen?",
+          "answer": "Als u uw wachtwoord bent vergeten, klikt u op 'Wachtwoord vergeten' op de inlogpagina. Voer uw e-mailadres in en u ontvangt een link waarmee u uw wachtwoord kunt resetten."
+        },
+        "tracking_1": {
+          "question": "Hoe kan ik mijn pakket volgen?",
+          "answer": "Om uw pakket te volgen, gaat u naar onze pagina 'Pakketvolging' en voert u uw trackingnummer in. U kunt uw pakket ook volgen via onze mobiele app of door te klikken op de trackinglink die u per e-mail heeft ontvangen."
+        },
+        "tracking_2": {
+          "question": "Mijn pakket staat als afgeleverd gemarkeerd, maar ik heb het niet ontvangen. Wat moet ik doen?",
+          "answer": "Als uw pakket als afgeleverd staat gemarkeerd maar u het niet heeft ontvangen, controleer dan eerst bij leden van uw huishouden of buren. Als uw pakket nog steeds niet gevonden is, neem dan contact op met onze klantenservice met uw trackingnummer."
+        },
+        "returns_1": {
+          "question": "Hoe retourneer ik een artikel?",
+          "answer": "Om een artikel te retourneren, logt u in op uw account en gaat u naar de betreffende bestelling. Volg de retourinstructies die kunnen variëren afhankelijk van de verkoper. Over het algemeen moet u een retourlabel afdrukken en uw pakket bij een Afhaalpunt afgeven."
+        },
+        "returns_2": {
+          "question": "Hoeveel kost een retourzending?",
+          "answer": "De kosten van een retourzending hangen af van het beleid van de verkoper. Sommige verkopers bieden gratis retourzendingen aan, terwijl anderen retourkosten in rekening kunnen brengen. Raadpleeg de algemene voorwaarden van de verkoper voor meer informatie."
+        },
+        "payment_1": {
+          "question": "Welke betaalmethoden accepteert u?",
+          "answer": "We accepteren verschillende betaalmethoden, waaronder creditcards (Visa, Mastercard), PayPal, en in bepaalde landen lokale betaalopties zoals iDEAL in Nederland of SOFORT in Duitsland."
+        },
+        "payment_2": {
+          "question": "Zijn de betalingen veilig?",
+          "answer": "Ja, alle betalingen op ons platform zijn veilig. We gebruiken SSL-encryptieprotocollen om uw bankgegevens te beschermen en voldoen aan de PCI DSS-standaarden."
+        }
+      },
+      "still_need_help": "Heeft u het antwoord op uw vraag niet gevonden?",
+      "contact_us": "Neem contact met ons op",
+      "back_to_top": "Terug naar boven"
+    },
+    "PT": {
+      "page_title": "Perguntas frequentes",
+      "page_subtitle": "Encontre respostas às suas perguntas sobre os nossos serviços e como funciona a Mondial Relay.",
+      "search_placeholder": "Procurar uma pergunta...",
+      "search_button": "Procurar",
+      "no_results": "Nenhum resultado corresponde à sua pesquisa.",
+      "categories": {
+        "delivery": "Entrega",
+        "pickup": "Pontos de recolha",
+        "account": "Conta",
+        "tracking": "Rastreio",
+        "returns": "Devoluções",
+        "payment": "Pagamento"
+      },
+      "questions": {
+        "delivery_1": {
+          "question": "Quais são os prazos de entrega?",
+          "answer": "Os prazos de entrega variam de acordo com o serviço escolhido. A entrega num Ponto de Recolha geralmente demora 2-3 dias úteis. A entrega ao domicílio pode demorar entre 1-5 dias úteis dependendo da sua localização e do serviço selecionado."
+        },
+        "delivery_2": {
+          "question": "Posso alterar o endereço de entrega depois de fazer o meu pedido?",
+          "answer": "Sim, pode alterar o endereço de entrega desde que a sua encomenda ainda não tenha sido enviada. Inicie sessão na sua conta de cliente e aceda à secção 'As minhas encomendas' para fazer esta alteração."
+        },
+        "delivery_3": {
+          "question": "A Mondial Relay faz entregas internacionais?",
+          "answer": "Sim, fazemos entregas em muitos países europeus, incluindo França, Bélgica, Luxemburgo, Espanha, Alemanha, Áustria, Países Baixos, Portugal e Itália."
+        },
+        "pickup_1": {
+          "question": "Como encontro um Ponto de Recolha perto de mim?",
+          "answer": "Pode encontrar um Ponto de Recolha perto de si utilizando a nossa ferramenta de pesquisa no nosso website. Basta introduzir o seu código postal ou cidade para ver uma lista dos Pontos de Recolha disponíveis na sua área."
+        },
+        "pickup_2": {
+          "question": "Durante quanto tempo a minha encomenda fica disponível num Ponto de Recolha?",
+          "answer": "A sua encomenda fica disponível durante 14 dias de calendário a partir da data de chegada ao Ponto de Recolha. Após este período, será automaticamente devolvida ao remetente."
+        },
+        "pickup_3": {
+          "question": "Que documentos preciso de apresentar para levantar a minha encomenda?",
+          "answer": "Para levantar a sua encomenda, deve apresentar um documento de identificação válido e o aviso de recolha ou código de recolha que lhe foi enviado por email ou SMS."
+        },
+        "account_1": {
+          "question": "Como crio uma conta Mondial Relay?",
+          "answer": "Para criar uma conta Mondial Relay, clique em 'Criar uma conta' na nossa página inicial. Em seguida, preencha o formulário com as suas informações pessoais e valide o seu registo através do email de confirmação que irá receber."
+        },
+        "account_2": {
+          "question": "Esqueci-me da minha palavra-passe, o que devo fazer?",
+          "answer": "Se se esqueceu da sua palavra-passe, clique em 'Esqueci-me da palavra-passe' na página de início de sessão. Introduza o seu endereço de email e receberá uma ligação que lhe permitirá repor a sua palavra-passe."
+        },
+        "tracking_1": {
+          "question": "Como posso rastrear a minha encomenda?",
+          "answer": "Para rastrear a sua encomenda, aceda à nossa página 'Rastreio de encomendas' e introduza o seu número de rastreio. Também pode rastrear a sua encomenda através da nossa aplicação móvel ou clicando na ligação de rastreio que lhe foi enviada por email."
+        },
+        "tracking_2": {
+          "question": "A minha encomenda está marcada como entregue mas eu não a recebi, o que devo fazer?",
+          "answer": "Se a sua encomenda está marcada como entregue mas não a recebeu, verifique primeiro junto dos membros da sua casa ou dos seus vizinhos. Se a sua encomenda ainda não for encontrada, contacte o nosso serviço de apoio ao cliente com o seu número de rastreio."
+        },
+        "returns_1": {
+          "question": "Como devolvo um artigo?",
+          "answer": "Para devolver um artigo, inicie sessão na sua conta e aceda à encomenda relevante. Siga as instruções de devolução que podem variar dependendo do vendedor. Geralmente, precisará de imprimir uma etiqueta de devolução e deixar a sua encomenda num Ponto de Recolha."
+        },
+        "returns_2": {
+          "question": "Quanto custa uma devolução?",
+          "answer": "O custo de uma devolução depende da política do vendedor. Alguns vendedores oferecem devoluções gratuitas, enquanto outros podem cobrar taxas de devolução. Consulte os termos e condições do vendedor para mais informações."
+        },
+        "payment_1": {
+          "question": "Que métodos de pagamento aceitam?",
+          "answer": "Aceitamos vários métodos de pagamento, incluindo cartões de crédito (Visa, Mastercard), PayPal e, em certos países, opções de pagamento locais como iDEAL nos Países Baixos ou SOFORT na Alemanha."
+        },
+        "payment_2": {
+          "question": "Os pagamentos são seguros?",
+          "answer": "Sim, todos os pagamentos feitos na nossa plataforma são seguros. Utilizamos protocolos de encriptação SSL para proteger os seus dados bancários e cumprimos as normas PCI DSS."
+        }
+      },
+      "still_need_help": "Não encontrou a resposta à sua pergunta?",
+      "contact_us": "Contacte-nos",
+      "back_to_top": "Voltar ao topo"
+    },
+    "AT": {
+      "page_title": "Häufig gestellte Fragen",
+      "page_subtitle": "Finden Sie Antworten auf Ihre Fragen zu unseren Dienstleistungen und zur Funktionsweise von Mondial Relay.",
+      "search_placeholder": "Frage suchen...",
+      "search_button": "Suchen",
+      "no_results": "Keine Ergebnisse für Ihre Suche gefunden.",
+      "categories": {
+        "delivery": "Lieferung",
+        "pickup": "Abholpunkte",
+        "account": "Konto",
+        "tracking": "Sendungsverfolgung",
+        "returns": "Rücksendungen",
+        "payment": "Zahlung"
+      },
+      "questions": {
+        "delivery_1": {
+          "question": "Wie sind die Lieferzeiten?",
+          "answer": "Die Lieferzeiten variieren je nach gewähltem Service. Die Lieferung an einen Abholpunkt dauert in der Regel 2-3 Werktage. Die Lieferung nach Hause kann je nach Standort und gewähltem Service zwischen 1 und 5 Werktagen dauern."
+        },
+        "delivery_2": {
+          "question": "Kann ich die Lieferadresse nach der Bestellung ändern?",
+          "answer": "Ja, Sie können die Lieferadresse ändern, solange Ihr Paket noch nicht verschickt wurde. Melden Sie sich in Ihrem Kundenkonto an und gehen Sie zum Bereich 'Meine Bestellungen', um diese Änderung vorzunehmen."
+        },
+        "delivery_3": {
+          "question": "Liefert Mondial Relay international?",
+          "answer": "Ja, wir liefern in viele europäische Länder, darunter Frankreich, Belgien, Luxemburg, Spanien, Deutschland, Österreich, die Niederlande, Portugal und Italien."
+        },
+        "pickup_1": {
+          "question": "Wie finde ich einen Abholpunkt in meiner Nähe?",
+          "answer": "Sie können einen Abholpunkt in Ihrer Nähe mit unserem Suchwerkzeug auf unserer Website finden. Geben Sie einfach Ihre Postleitzahl oder Stadt ein, um eine Liste der verfügbaren Abholpunkte in Ihrer Gegend anzuzeigen."
+        },
+        "pickup_2": {
+          "question": "Wie lange bleibt mein Paket an einem Abholpunkt verfügbar?",
+          "answer": "Ihr Paket bleibt ab dem Tag der Ankunft am Abholpunkt 14 Kalendertage lang verfügbar. Nach diesem Zeitraum wird es automatisch an den Absender zurückgeschickt."
+        },
+        "pickup_3": {
+          "question": "Welche Dokumente muss ich vorlegen, um mein Paket abzuholen?",
+          "answer": "Um Ihr Paket abzuholen, müssen Sie einen gültigen Ausweis und die Abholbenachrichtigung oder den Abholcode vorlegen, der Ihnen per E-Mail oder SMS zugesandt wurde."
+        },
+        "account_1": {
+          "question": "Wie erstelle ich ein Mondial Relay-Konto?",
+          "answer": "Um ein Mondial Relay-Konto zu erstellen, klicken Sie auf unserer Homepage auf 'Konto erstellen'. Füllen Sie dann das Formular mit Ihren persönlichen Daten aus und bestätigen Sie Ihre Registrierung über die Bestätigungs-E-Mail, die Sie erhalten werden."
+        },
+        "account_2": {
+          "question": "Ich habe mein Passwort vergessen, was soll ich tun?",
+          "answer": "Wenn Sie Ihr Passwort vergessen haben, klicken Sie auf der Anmeldeseite auf 'Passwort vergessen'. Geben Sie Ihre E-Mail-Adresse ein und Sie erhalten einen Link, mit dem Sie Ihr Passwort zurücksetzen können."
+        },
+        "tracking_1": {
+          "question": "Wie verfolge ich mein Paket?",
+          "answer": "Um Ihr Paket zu verfolgen, gehen Sie auf unsere Seite 'Paketverfolgung' und geben Sie Ihre Sendungsnummer ein. Sie können Ihr Paket auch über unsere mobile App verfolgen oder indem Sie auf den Verfolgungslink klicken, der Ihnen per E-Mail zugesandt wurde."
+        },
+        "tracking_2": {
+          "question": "Mein Paket ist als zugestellt markiert, aber ich habe es nicht erhalten. Was soll ich tun?",
+          "answer": "Wenn Ihr Paket als zugestellt markiert ist, Sie es aber nicht erhalten haben, überprüfen Sie zuerst bei Mitgliedern Ihres Haushalts oder Ihren Nachbarn. Wenn Ihr Paket immer noch nicht gefunden wird, kontaktieren Sie unseren Kundenservice mit Ihrer Sendungsnummer."
+        },
+        "returns_1": {
+          "question": "Wie sende ich einen Artikel zurück?",
+          "answer": "Um einen Artikel zurückzusenden, melden Sie sich in Ihrem Konto an und greifen Sie auf die betreffende Bestellung zu. Befolgen Sie die Rücksendeanweisungen, die je nach Verkäufer variieren können. In der Regel müssen Sie ein Rücksendeetikett ausdrucken und Ihr Paket an einem Abholpunkt abgeben."
+        },
+        "returns_2": {
+          "question": "Wie viel kostet eine Rücksendung?",
+          "answer": "Die Kosten für eine Rücksendung hängen von der Richtlinie des Verkäufers ab. Einige Verkäufer bieten kostenlose Rücksendungen an, während andere Rücksendegebühren erheben können. Informieren Sie sich in den Allgemeinen Geschäftsbedingungen des Verkäufers."
+        },
+        "payment_1": {
+          "question": "Welche Zahlungsmethoden akzeptieren Sie?",
+          "answer": "Wir akzeptieren verschiedene Zahlungsmethoden, darunter Kreditkarten (Visa, Mastercard), PayPal und in bestimmten Ländern lokale Zahlungsoptionen wie iDEAL in den Niederlanden oder SOFORT in Deutschland."
+        },
+        "payment_2": {
+          "question": "Sind die Zahlungen sicher?",
+          "answer": "Ja, alle Zahlungen auf unserer Plattform sind sicher. Wir verwenden SSL-Verschlüsselungsprotokolle, um Ihre Bankdaten zu schützen und entsprechen den PCI DSS-Standards."
+        }
+      },
+      "still_need_help": "Haben Sie nicht die Antwort auf Ihre Frage gefunden?",
+      "contact_us": "Kontaktieren Sie uns",
+      "back_to_top": "Zurück nach oben"
+    }
+  }
+}
